@@ -1,3 +1,5 @@
+# AI-assisted revision draft; pending volunteer review via Transifex.
+# Original translator credits retained. Not an upstream submission.
 # Translations template for seedsigner.
 # Copyright (C) 2026 ORGANIZATION
 # This file is distributed under the same license as the seedsigner project.
@@ -30,7 +32,7 @@ msgstr "tBtc"
 #. Testnet sats
 #: src/seedsigner/gui/components.py
 msgid "tSats"
-msgstr "tSat-ok"
+msgstr "tSat"
 
 #: src/seedsigner/gui/components.py src/seedsigner/gui/screens/psbt_screens.py
 msgid "btc"
@@ -39,21 +41,23 @@ msgstr "btc"
 #: src/seedsigner/gui/components.py src/seedsigner/gui/screens/psbt_screens.py
 #: src/seedsigner/models/settings_definition.py
 msgid "sats"
-msgstr "sat-ok"
+msgstr "sat"
 
 #: src/seedsigner/gui/toast.py
 msgid ""
 "You can remove\n"
 "the SD card now"
-msgstr "Eltávolíthatja az SD kártyát"
+msgstr ""
+"Az SD-kártya már\n"
+"eltávolítható."
 
 #: src/seedsigner/gui/toast.py
 msgid "SD card removed"
-msgstr "SD kártya eltávolítva"
+msgstr "SD-kártya eltávolítva"
 
 #: src/seedsigner/gui/toast.py
 msgid "SD card inserted"
-msgstr "SD kártya észlelve"
+msgstr "SD-kártya behelyezve"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Review Transaction"
@@ -69,11 +73,11 @@ msgstr "1 bemenet"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "input 1"
-msgstr "bemenet 1"
+msgstr "1. bemenet"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "input 2"
-msgstr "bemenet 2"
+msgstr "2. bemenet"
 
 #. Indicates that items have been omitted from a series: e.g. "1, 2, 3, [...],
 #. 8"
@@ -84,7 +88,7 @@ msgstr "[ ... ]"
 #. Input number will be inserted (e.g. "input 3")
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "input {}"
-msgstr "bemenet {}"
+msgstr "{}. bemenet"
 
 #. Ellipsis ("...") characters used to truncate an address (e.g. "bc1qabc...")
 #: src/seedsigner/gui/screens/psbt_screens.py
@@ -94,16 +98,16 @@ msgstr "..."
 #: src/seedsigner/gui/screens/psbt_screens.py
 #: src/seedsigner/views/psbt_views.py
 msgid "self-transfer"
-msgstr "öntranszfer"
+msgstr "saját fogadási"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "recipient 1"
-msgstr "címzett 1"
+msgstr "1. címzett"
 
 #. Inserts the recipient number (e.g. the fifth one is: "recipient 5")
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "recipient {}"
-msgstr "címzett {}"
+msgstr "{}. címzett"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "fee"
@@ -123,7 +127,7 @@ msgstr "visszajáró"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Transaction Math"
-msgstr "Tranzakció számítás"
+msgstr "Tranzakció összegei"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Review recipients"
@@ -150,7 +154,7 @@ msgstr "{} visszajáró"
 #: src/seedsigner/gui/screens/psbt_screens.py
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "change address"
-msgstr "visszajáró címe"
+msgstr "visszajáró cím"
 
 #. Describes the address type (change or receive)
 #: src/seedsigner/gui/screens/psbt_screens.py
@@ -165,12 +169,12 @@ msgstr "#"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Address verified!"
-msgstr "Cím hitelesítve!"
+msgstr "A cím ellenőrizve!"
 
 #. Shown when displaying OP_RETURN as non-human-readable hexadecimal data
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "raw hex data"
-msgstr "nyers hex adat"
+msgstr "nyers hexadecimális adat"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Sign Transaction"
@@ -178,7 +182,7 @@ msgstr "Tranzakció aláírása"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "Click to approve this transaction"
-msgstr "Kattintson a tranzakció jóváhagyásához"
+msgstr "Nyomja meg a gombot a tranzakció jóváhagyásához."
 
 #: src/seedsigner/gui/screens/scan_screens.py
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -218,7 +222,7 @@ msgstr "Vigyázat"
 
 #: src/seedsigner/gui/screens/screen.py src/seedsigner/views/seed_views.py
 msgid "Privacy Leak!"
-msgstr "Adatvédelmi szivárgás!"
+msgstr "Adatvédelmi kockázat!"
 
 #: src/seedsigner/gui/screens/screen.py
 msgid "I understand"
@@ -226,7 +230,7 @@ msgstr "Értem"
 
 #: src/seedsigner/gui/screens/screen.py
 msgid "Classified Info!"
-msgstr "Bizalmas Információ!"
+msgstr "Bizalmas adat!"
 
 #: src/seedsigner/gui/screens/screen.py src/seedsigner/views/scan_views.py
 #: src/seedsigner/views/view.py
@@ -235,7 +239,7 @@ msgstr "Hiba"
 
 #: src/seedsigner/gui/screens/screen.py
 msgid "Restarting"
-msgstr "Újraindítás"
+msgstr "Újraindulás"
 
 #: src/seedsigner/gui/screens/screen.py
 msgid ""
@@ -243,17 +247,17 @@ msgid ""
 "\n"
 "All in-memory data will be wiped."
 msgstr ""
-"SeedSigner újraindul.\n"
-"Minden memóriában\n"
-"tárolt adat törlődik."
+"A SeedSigner újraindul.\n"
+"\n"
+"A memóriában tárolt összes adat törlődik."
 
 #: src/seedsigner/gui/screens/screen.py
 msgid "Just Unplug It"
-msgstr "Csak húzza ki"
+msgstr "Húzza ki a tápkábelt"
 
 #: src/seedsigner/gui/screens/screen.py
 msgid "It is safe to disconnect power at any time."
-msgstr "Az áramellátás bármely pillanatban biztonságosan megszüntethető."
+msgstr "A tápellátás bármikor biztonságosan megszakítható."
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Finalize Seed"
@@ -264,29 +268,28 @@ msgstr "Seed véglegesítése"
 #: src/seedsigner/gui/screens/tools_screens.py
 #: src/seedsigner/views/seed_views.py
 msgid "fingerprint"
-msgstr "ujjlenyomat"
+msgstr "kulcsujjlenyomat"
 
 #. Displays the page number and total: (e.g. page 1 of 6)
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Seed Words: {}/{}"
-msgstr "Seed szavak: {}/{}"
+msgstr "Helyreállító szavak: {}/{}"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "BIP-85 Index"
-msgstr "BIP-85 index"
+msgstr "BIP85 index"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Verify Backup?"
-msgstr "Biztonsági mentés ellenőrzése?"
+msgstr "Ellenőrzi a mentést?"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Optionally verify that your mnemonic backup is correct."
-msgstr ""
-"Opcionálisan ellenőrizze, hogy a emlékezeterősítő biztonság mentése helyes."
+msgstr "Ellenőrizheti, hogy a helyreállító szavak mentése helyes-e."
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Derivation Path"
-msgstr "Származtatási út"
+msgstr "Származtatási útvonal"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 #: src/seedsigner/views/seed_views.py
@@ -295,14 +298,14 @@ msgstr "Xpub exportálása"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Xpub Details"
-msgstr "Xpub részletek"
+msgstr "Xpub részletei"
 
 #. Short for "BIP-32 Master Fingerprint"
 #. a label for the shortened Key-id of a BIP-32 master HD wallet
 #: src/seedsigner/gui/screens/seed_screens.py
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "Fingerprint"
-msgstr "Ujjlenyomat"
+msgstr "Kulcsujjlenyomat"
 
 #. Short for "Derivation Path"
 #. a label for the derivation-path into a BIP-32 HD wallet
@@ -313,23 +316,23 @@ msgstr "Származtatás"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Xpub"
-msgstr "Xpub"
+msgstr "xpub"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 #: src/seedsigner/models/settings_definition.py
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-39 Passphrase"
-msgstr "BIP-39 jelszó"
+msgstr "BIP39 jelmondat"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Verify Passphrase"
-msgstr "Jelszó ellenőrzése"
+msgstr "Jelmondat ellenőrzése"
 
 #. Describes the effect of applying a BIP-39 passphrase; it changes the seed's
 #. fingerprint
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "changes fingerprint"
-msgstr "ujjlenyomatot módosít"
+msgstr "módosítja a kulcsujjlenyomatot"
 
 #. Refers to the SeedQR type: Standard or Compact
 #: src/seedsigner/gui/screens/seed_screens.py
@@ -339,7 +342,7 @@ msgstr "Standard"
 #. Briefly explains the Standard SeedQR data format
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "BIP-39 wordlist indices"
-msgstr "A BIP-39 szólista indexei"
+msgstr "BIP39 szólista indexei"
 
 #. Refers to the SeedQR type: Standard or Compact
 #: src/seedsigner/gui/screens/seed_screens.py
@@ -349,11 +352,11 @@ msgstr "Kompakt"
 #. Briefly explains the Compact SeedQR data format
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Raw entropy bits"
-msgstr "Nyers entrópia bitek"
+msgstr "Nyers entrópiabitek"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Transcribe SeedQR"
-msgstr "SeedQR átírása"
+msgstr "SeedQR lemásolása"
 
 #. Refers to the QR code size: 21x21, 25x25, or 29x29
 #: src/seedsigner/gui/screens/seed_screens.py
@@ -362,14 +365,13 @@ msgstr "{}x{} kezdése"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "click to exit"
-msgstr "Kattintson a kilépéshez"
+msgstr "gombnyomásra kilép"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid ""
 "Optionally scan your transcribed SeedQR to confirm that it reads back "
 "correctly."
-msgstr ""
-"Opcionálisan szkennelje a lemásolt SeedQR-t és igazolja annak hitelességét."
+msgstr "Beolvashatja a lemásolt SeedQR-t, hogy ellenőrizze az olvashatóságát."
 
 #: src/seedsigner/gui/screens/seed_screens.py
 #: src/seedsigner/views/seed_views.py
@@ -392,28 +394,26 @@ msgstr "index {}"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Multisig Verification"
-msgstr "Többaláírás ellenőrzése"
+msgstr "Multisig-ellenőrzés"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid ""
 "Load your multisig wallet descriptor to verify your receive/self-transfer or"
 " change address."
-msgstr ""
-"Töltse be a többaláírásos tárca leírót a fogadási/öntranszfer vagy "
-"visszajáró cím hitelesítéséhez."
+msgstr "A fogadási (saját) vagy visszajáró cím ellenőrzéséhez töltse be a multisig tárcadeszkriptort."
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Descriptor Loaded"
-msgstr "Tárcaleíró betöltve"
+msgstr "Deszkriptor betöltve"
 
 #. Label for the multisig wallet's signing policy (e.g. 2-of-3)
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Policy"
-msgstr "Szabály"
+msgstr "Aláírási szabály"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Signing Keys"
-msgstr "Aláíró kulcsok"
+msgstr "Aláírókulcsok"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Review Message"
@@ -437,7 +437,7 @@ msgstr "Üzenet aláírása"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "derivation path"
-msgstr "származtatási út"
+msgstr "származtatási útvonal"
 
 #: src/seedsigner/gui/screens/settings_screens.py
 #: src/seedsigner/views/settings_views.py src/seedsigner/views/view.py
@@ -453,7 +453,7 @@ msgstr "I/O teszt"
 #. Blank the screen
 #: src/seedsigner/gui/screens/settings_screens.py
 msgid "Clear"
-msgstr "Tisztitás"
+msgstr "Törlés"
 
 #: src/seedsigner/gui/screens/settings_screens.py
 msgid "Exit"
@@ -480,13 +480,14 @@ msgid ""
 "\n"
 "Donate onchain or LN at:"
 msgstr ""
-"A SeedSigner 100%%-ban ingyenes és nyílt forráskódú. Kizárólag a Bitcoin-közösség támogatja.\n"
-"Adományozás on-chain vagy LN-en:"
+"A SeedSigner 100%%-ban ingyenes és nyílt forráskódú, kizárólag a Bitcoin-közösség támogatja.\n"
+"\n"
+"Adomány on-chain vagy LN-en:"
 
 #: src/seedsigner/gui/screens/settings_screens.py
 #: src/seedsigner/views/settings_views.py
 msgid "Settings QR"
-msgstr "Beállítások QR"
+msgstr "Beállítások QR-kódja"
 
 #: src/seedsigner/gui/screens/settings_screens.py
 msgid "Settings updated..."
@@ -494,16 +495,16 @@ msgstr "Beállítások frissítve..."
 
 #: src/seedsigner/gui/screens/settings_screens.py src/seedsigner/views/view.py
 msgid "Home"
-msgstr "Otthon"
+msgstr "Főmenü"
 
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "click a button"
-msgstr "nyomjon egy gombot"
+msgstr "nyomjon meg egy gombot"
 
 #. A prompt to the user to either accept or reshoot the image
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "reshoot"
-msgstr "ismétlés"
+msgstr "újrafelvétel"
 
 #. A prompt to the user to either accept or reshoot the image
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -518,7 +519,7 @@ msgstr "Kockadobás {}/{}"
 #. Build the last word in a 12 or 24 word BIP-39 mnemonic seed phrase.
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "Build Final Word"
-msgstr "Utolsó szó építése"
+msgstr "Utolsó szó kiszámítása"
 
 #. Final word calc. `mnemonic_length` = 12 or 24. `num_bits` = 7 or 3 (bits of
 #. entropy in final word).
@@ -526,9 +527,7 @@ msgstr "Utolsó szó építése"
 msgid ""
 "The {mnemonic_length}th word is built from {num_bits} more entropy bits plus"
 " auto-calculated checksum."
-msgstr ""
-"A {mnemonic_length}. szó még {num_bits} entrópia bitből és a kiszámított "
-"ellenőrzőösszegből épül."
+msgstr "A(z) {mnemonic_length}. szó további {num_bits} entrópiabitből és automatikusan számított ellenőrzőösszegből áll."
 
 #. current coin-flip number vs total flips (e.g. flip 3 of 4)
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -548,12 +547,12 @@ msgstr "Írás = 0"
 #. The additional entropy the user supplied (e.g. coin flips)
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "Your input: \"{}\""
-msgstr "Bemeneted: \"{}\""
+msgstr "A megadott érték: „{}”"
 
 #. A function of "x" to be used for detecting errors in "x"
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "Checksum"
-msgstr "Ellenőrző összeg"
+msgstr "Ellenőrzőösszeg"
 
 #. labeled presentation of the last word in a BIP-39 mnemonic seed phrase.
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -579,7 +578,7 @@ msgstr "Címböngésző"
 #. a label for a BIP-380-ish Output Descriptor
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "Wallet descriptor"
-msgstr "Tárca leírása"
+msgstr "Tárcadeszkriptor"
 
 #. Insert the number of addrs displayed per screen (e.g. "Next 10")
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -596,7 +595,7 @@ msgstr "Kikapcsolva"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Prompt"
-msgstr "Bemenet"
+msgstr "Rákérdezés"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Required"
@@ -615,7 +614,7 @@ msgstr "Statikus"
 #. QR code format option: old format that Specter Desktop used to use
 #: src/seedsigner/models/settings_definition.py
 msgid "Specter legacy"
-msgstr "Specter régi"
+msgstr "Specter (régi)"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "BTC"
@@ -623,11 +622,11 @@ msgstr "BTC"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Threshold at 0.01"
-msgstr "Küszöb 0.01-nél"
+msgstr "Küszöbérték: 0,01"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "BTC | sats hybrid"
-msgstr "BTC | sat-ok hibrid"
+msgstr "BTC / sat vegyesen"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "0°"
@@ -674,11 +673,11 @@ msgstr "Regtest"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Store Settings on SD card"
-msgstr "Beállítások mentése az SD kártyára"
+msgstr "Beállítások mentése SD-kártyára"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Insert SD card to enable"
-msgstr "Helyezzen be SD kártyát az engedélyezéshez"
+msgstr "Helyezzen be SD-kártyát az engedélyezéshez."
 
 #: src/seedsigner/models/settings_definition.py
 #: src/seedsigner/views/seed_views.py
@@ -688,15 +687,15 @@ msgstr "Egyaláírásos"
 #: src/seedsigner/models/settings_definition.py
 #: src/seedsigner/views/seed_views.py
 msgid "Multisig"
-msgstr "Tőbbaláírásos"
+msgstr "Multisig"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Native Segwit"
-msgstr "Native Segwit"
+msgstr "Native SegWit"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Nested Segwit"
-msgstr "Nested Segwit"
+msgstr "Nested SegWit"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Legacy"
@@ -708,7 +707,7 @@ msgstr "Taproot"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Custom Derivation"
-msgstr "Saját származtatás"
+msgstr "Egyéni származtatás"
 
 #. MicroSD notification duration setting - Display notification for 5 seconds
 #: src/seedsigner/models/settings_definition.py
@@ -719,12 +718,12 @@ msgstr "5 másodperc"
 #. card is removed
 #: src/seedsigner/models/settings_definition.py
 msgid "Until SD removed"
-msgstr "Amíg az SD kártya nincs eltávolítva"
+msgstr "Az SD-kártya eltávolításáig"
 
 #. Terminology used by Electrum seeds; equivalent to BIP-39 passphrase
 #: src/seedsigner/models/settings_definition.py
 msgid "Custom Extension"
-msgstr "Saját kiterjesztés"
+msgstr "Egyéni kiterjesztés"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Language"
@@ -732,23 +731,23 @@ msgstr "Nyelv"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Mnemonic language"
-msgstr "Emlékezeterősítő nyelv"
+msgstr "Helyreállító szavak nyelve"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Persistent settings"
-msgstr "Megmaradó beállítások"
+msgstr "Tartós beállítások"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Denomination display"
-msgstr "Címletkijelző"
+msgstr "Összeg egysége"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Bitcoin network"
-msgstr "Bitcoin hálózat"
+msgstr "Bitcoin-hálózat"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "QR code density"
-msgstr "QR kód sűrűsége"
+msgstr "QR-kód sűrűsége"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Sig types"
@@ -760,19 +759,19 @@ msgstr "Szkripttípusok"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Xpub QR format"
-msgstr "Xpub QR formátum"
+msgstr "Xpub QR-formátuma"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Show xpub details"
-msgstr "Xpub részletei megjelenítése"
+msgstr "Xpub részleteinek megjelenítése"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "BIP-39 passphrase"
-msgstr "BIP-39 jelszó"
+msgstr "BIP39 jelmondat"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Camera rotation"
-msgstr "Kamera elforgatás"
+msgstr "Kamera elforgatása"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Compact SeedQR"
@@ -780,19 +779,19 @@ msgstr "Kompakt SeedQR"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "BIP-85 child seeds"
-msgstr "BIP-85 gyermek seed-ek"
+msgstr "BIP85 származtatott seedek"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Electrum seeds"
-msgstr "Electrum seed-ek"
+msgstr "Electrum seedek"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Native Segwit only"
-msgstr "Kizárólag Native Segwit"
+msgstr "Csak Native SegWit"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "MicroSD notification duration"
-msgstr "MicroSD értesítés időtartama"
+msgstr "MicroSD-értesítés időtartama"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Message signing"
@@ -804,11 +803,11 @@ msgstr "Adatvédelmi figyelmeztetések megjelenítése"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Show dire warnings"
-msgstr "Komoly figyelmeztetések megjelenítése"
+msgstr "Súlyos figyelmeztetések megjelenítése"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Show QR brightness tips"
-msgstr "QR fényerejének tippjei megjelenítése"
+msgstr "QR-fényerőtippek megjelenítése"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Show partner logos"
@@ -823,31 +822,31 @@ msgstr "Kijelzőtípus"
 #. Hardware settings option to invert how the screen driver displays colors.
 #: src/seedsigner/models/settings_definition.py
 msgid "Invert colors"
-msgstr "Színek megfordítása"
+msgstr "Színek invertálása"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "QR background color"
-msgstr "QR hátterének színe"
+msgstr "QR-kód háttérszíne"
 
 #: src/seedsigner/views/psbt_views.py src/seedsigner/views/seed_views.py
 #: src/seedsigner/views/tools_views.py
 msgid "Scan a seed"
-msgstr "Seed szkennelése"
+msgstr "Seed beolvasása"
 
 #: src/seedsigner/views/psbt_views.py src/seedsigner/views/seed_views.py
 #: src/seedsigner/views/tools_views.py
 msgid "Enter 12-word seed"
-msgstr "Írja be a 12 szavas seed-et"
+msgstr "12 szó bevitele"
 
 #: src/seedsigner/views/psbt_views.py src/seedsigner/views/seed_views.py
 #: src/seedsigner/views/tools_views.py
 msgid "Enter 24-word seed"
-msgstr "Írja be a 24 szavas seed-et"
+msgstr "24 szó bevitele"
 
 #: src/seedsigner/views/psbt_views.py src/seedsigner/views/seed_views.py
 #: src/seedsigner/views/tools_views.py
 msgid "Enter Electrum seed"
-msgstr "Adja meg az Electrum seed-et"
+msgstr "Electrum seed bevitele"
 
 #. Inserts fingerprint w/"?" to indicate that this seed can't sign the current
 #. PSBT
@@ -865,15 +864,13 @@ msgstr "PSBT elemzése..."
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Unsupported Script Type!"
-msgstr "Nem támogatott szkript típus!"
+msgstr "Nem támogatott szkripttípus!"
 
 #: src/seedsigner/views/psbt_views.py
 msgid ""
 "Transaction has unsupported input script type, please verify your change "
 "addresses."
-msgstr ""
-"A tranzakció nem támogatott beviteli szkriptet tartalmaz. Ellenőrizze a "
-"visszajáró címet."
+msgstr "Nem támogatott bemeneti szkripttípus. Ellenőrizze a visszajáró címeket."
 
 #: src/seedsigner/views/psbt_views.py src/seedsigner/views/view.py
 msgid "Continue"
@@ -883,14 +880,13 @@ msgstr "Tovább"
 #. spent
 #: src/seedsigner/views/psbt_views.py
 msgid "Full Spend!"
-msgstr "Teljes költés!"
+msgstr "Nincs visszajáró!"
 
 #: src/seedsigner/views/psbt_views.py
 msgid ""
 "This transaction spends its entire input value. No change is coming back to "
 "your wallet."
-msgstr ""
-"Ez a tranzakció az egész beviteli értéket elkölti. Nem kap visszajárót."
+msgstr "A tranzakció a bemenetek teljes értékét felhasználja. Nem érkezik visszajáró a tárcájába."
 
 #. Future-tense used to indicate that this transaction will send this amount,
 #. as opposed to "Send" on its own which could be misread as an instant
@@ -898,7 +894,7 @@ msgstr ""
 #. (e.g. "Send Now").
 #: src/seedsigner/views/psbt_views.py
 msgid "Will Send"
-msgstr "Küldeni fog"
+msgstr "Küldendő összeg"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Next recipient"
@@ -906,24 +902,24 @@ msgstr "Következő címzett"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Skip verification"
-msgstr "Igazolás átugrása"
+msgstr "Ellenőrzés kihagyása"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Verify multisig change"
-msgstr "Többaláírásos visszajáró hitelesítése"
+msgstr "Multisig visszajáró ellenőrzése"
 
 #. The amount you're receiving back from the transaction
 #: src/seedsigner/views/psbt_views.py
 msgid "Your Change"
-msgstr "Az Ön visszajárója"
+msgstr "Visszajáró összege"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Self-Transfer"
-msgstr "Öntranszfer"
+msgstr "Saját tárcába utalás"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Verify multisig addr"
-msgstr "Többaláírásos cím hitelesítése"
+msgstr "Multisig cím ellenőrzése"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Verifying Change..."
@@ -931,18 +927,17 @@ msgstr "Visszajáró ellenőrzése..."
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Verifying Self-Transfer..."
-msgstr "Öntranszfer ellenőrzése..."
+msgstr "Saját cím ellenőrzése..."
 
 #. Variable is either "change" or "self-transfer".
 #: src/seedsigner/views/psbt_views.py
 msgid "Transaction's {} address could not be verified from wallet descriptor."
-msgstr ""
-"A tranzakció {} címét nem lehetett leellenőrizni a tárca leíró segítségével."
+msgstr "A tranzakció {} címét nem sikerült ellenőrizni a tárcadeszkriptor alapján."
 
 #. Variable is either "change" or "self-transfer".
 #: src/seedsigner/views/psbt_views.py
 msgid "Transaction's {} address could not be generated from your seed."
-msgstr "A tranzakció {} címét nem lehetett megépíteni a seed-ből."
+msgstr "A tranzakció {} címét nem sikerült származtatni a seedből."
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Suspicious Transaction"
@@ -950,7 +945,7 @@ msgstr "Gyanús tranzakció"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Address Verification Failed"
-msgstr "Cím igazolása sikertelen"
+msgstr "Sikertelen címellenőrzés"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Discard transaction"
@@ -958,11 +953,11 @@ msgstr "Tranzakció elvetése"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Approve transaction"
-msgstr "Tranzakció jöváhagyása"
+msgstr "Tranzakció jóváhagyása"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Select different seed"
-msgstr "Válasszon egy másik seed-et"
+msgstr "Másik seed kiválasztása"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Transaction Error"
@@ -970,63 +965,63 @@ msgstr "Tranzakciós hiba"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Signing Failed"
-msgstr "Aláírás sikertelen"
+msgstr "Sikertelen aláírás"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Signing with this seed did not add a valid signature."
-msgstr "Ezzel a seed-del való aláírás nem eredményezett helyes aláírást."
+msgstr "Ezzel a seeddel nem sikerült érvényes aláírást hozzáadni."
 
 #: src/seedsigner/views/scan_views.py
 msgid "Scan a QR code"
-msgstr "QR kód szkennelése"
+msgstr "QR-kód beolvasása"
 
 #: src/seedsigner/views/scan_views.py
 msgid "QRCode not recognized or not yet supported."
-msgstr "A QR kód nem lett felismerve vagy még nem támogatott."
+msgstr "Ismeretlen vagy nem támogatott QR-kód."
 
 #: src/seedsigner/views/scan_views.py
 msgid "Wrong QR Type"
-msgstr "Hibás QR típus"
+msgstr "Nem megfelelő QR-kódtípus"
 
 #: src/seedsigner/views/scan_views.py
 msgid "Scan Transaction"
-msgstr "Tranzakció szkennelése"
+msgstr "Tranzakció beolvasása"
 
 #: src/seedsigner/views/scan_views.py
 msgid "Expected a transaction"
-msgstr "Tranzakció elvárva"
+msgstr "Tranzakció szükséges"
 
 #: src/seedsigner/views/scan_views.py
 msgid "Scan SeedQR"
-msgstr "SeedQR szkennelése"
+msgstr "SeedQR beolvasása"
 
 #: src/seedsigner/views/scan_views.py
 msgid "Expected a SeedQR"
-msgstr "SeedQR elvárva"
+msgstr "SeedQR szükséges"
 
 #: src/seedsigner/views/scan_views.py src/seedsigner/views/seed_views.py
 msgid "Scan descriptor"
-msgstr "Tárca leírása szkennelése"
+msgstr "Deszkriptor beolvasása"
 
 #: src/seedsigner/views/scan_views.py
 msgid "Expected a wallet descriptor QR"
-msgstr "Tárca leíró QR elvárva"
+msgstr "Tárcadeszkriptor-QR szükséges"
 
 #: src/seedsigner/views/scan_views.py
 msgid "Scan address QR"
-msgstr "Cím QR szkennelése"
+msgstr "Cím QR-kódjának beolvasása"
 
 #: src/seedsigner/views/scan_views.py
 msgid "Expected an address QR"
-msgstr "Cím QR elvárva"
+msgstr "Cím QR-kódja szükséges"
 
 #: src/seedsigner/views/scan_views.py
 msgid "Unknown QR Type"
-msgstr "Ismeretlen QR típus"
+msgstr "Ismeretlen QR-kódtípus"
 
 #: src/seedsigner/views/scan_views.py
 msgid "QRCode is invalid or is a data format not yet supported."
-msgstr "A QR-kód érvénytelen, vagy ez a formátum még nem támogatott."
+msgstr "A QR-kód érvénytelen vagy nem támogatott adatformátumú."
 
 #: src/seedsigner/views/scan_views.py src/seedsigner/views/view.py
 msgid "Back to Main Menu"
@@ -1035,7 +1030,7 @@ msgstr "Vissza a főmenübe"
 #. This is on the opening splash screen, displayed above the HRF logo
 #: src/seedsigner/views/screensaver.py
 msgid "With support from:"
-msgstr "Támogatásával:"
+msgstr "Támogatók:"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Load a seed"
@@ -1043,15 +1038,15 @@ msgstr "Seed betöltése"
 
 #: src/seedsigner/views/seed_views.py
 msgid "In-Memory Seeds"
-msgstr "Memóriában lévő seed-ek"
+msgstr "Betöltött seedek"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Load the seed to verify"
-msgstr "Töltsön be egy seed-et annak igazolásához"
+msgstr "Töltse be az ellenőrzéshez használt seedet."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Select seed to verify"
-msgstr "Válasszon ki egy seed-et annak igazolásához"
+msgstr "Seed kiválasztása ellenőrzéshez"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Sign Message"
@@ -1059,19 +1054,19 @@ msgstr "Üzenet aláírása"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Load the seed to sign with"
-msgstr "Töltsön be egy seed-et amivel aláír"
+msgstr "Töltse be az aláíráshoz használt seedet."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Select seed to sign with"
-msgstr "Válasszon ki egy seed-et amivel aláír"
+msgstr "Seed kiválasztása aláíráshoz"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Scan a SeedQR"
-msgstr "SeedQR szkennelése"
+msgstr "SeedQR beolvasása"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Create a seed"
-msgstr "Seed készítése"
+msgstr "Seed létrehozása"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Load a Seed"
@@ -1080,7 +1075,7 @@ msgstr "Seed betöltése"
 #. Inserts the word number (e.g. "Seed Word #6")
 #: src/seedsigner/views/seed_views.py
 msgid "Seed Word #{}"
-msgstr "{}. seed szó"
+msgstr "{}. helyreállító szó"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Review & edit"
@@ -1092,11 +1087,11 @@ msgstr "Elvetés"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Invalid Mnemonic!"
-msgstr "Helytelen emlékezeterősítő!"
+msgstr "Érvénytelen helyreállító kifejezés!"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Checksum failure; not a valid seed phrase."
-msgstr "Ellenőrzőösszegi hiba; helytelen seed kifejezés."
+msgstr "Hibás ellenőrzőösszeg. Érvénytelen helyreállító kifejezés."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Done"
@@ -1104,31 +1099,31 @@ msgstr "Kész"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Edit passphrase"
-msgstr "Jelszó megváltoztatása"
+msgstr "Jelmondat módosítása"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Discard passphrase"
-msgstr "Jelszó elvetése"
+msgstr "Jelmondat elvetése"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Skip passphrase"
-msgstr "Jelszó átugrása"
+msgstr "Jelmondat kihagyása"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Discard passphrase?"
-msgstr "Jelszó elvetése?"
+msgstr "Elveti a jelmondatot?"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Your current passphrase entry will be erased."
-msgstr "A jelenlegi jelszó megsemmisítésre kerül."
+msgstr "A most megadott jelmondat törlődik."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Skip passphrase?"
-msgstr "Jelszó átugrása?"
+msgstr "Kihagyja a jelmondatot?"
 
 #: src/seedsigner/views/seed_views.py
 msgid "You have not entered a passphrase yet."
-msgstr "Még nem adott meg jelszavat."
+msgstr "Még nem adott meg jelmondatot."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Keep seed"
@@ -1137,23 +1132,23 @@ msgstr "Seed megtartása"
 #. Inserts the seed fingerprint
 #: src/seedsigner/views/seed_views.py
 msgid "Wipe seed {} from the device?"
-msgstr "Kitörli a {} seed-et a készülékről?"
+msgstr "Törli a(z) {} seedet az eszköz memóriájából?"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Discard Seed?"
-msgstr "Seed elvetése?"
+msgstr "Elveti a seedet?"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Electrum Warning"
-msgstr "Electrum figyelmeztetés"
+msgstr "Electrum-figyelmeztetés"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Some features are disabled for Electrum seeds."
-msgstr "Valamely funkciók nem elérhetőek Electrum seed-ekhez."
+msgstr "Egyes funkciók Electrum seedekkel nem érhetők el."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Scan transaction"
-msgstr "Tranzakció szkennelése"
+msgstr "Tranzakció beolvasása"
 
 #: src/seedsigner/views/seed_views.py src/seedsigner/views/tools_views.py
 msgid "Address explorer"
@@ -1161,11 +1156,11 @@ msgstr "Címböngésző"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Backup seed"
-msgstr "Seed biztonsági mentése"
+msgstr "Seed mentése"
 
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-85 child seed"
-msgstr "BIP-85 gyermek seed"
+msgstr "BIP85 származtatott seed"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Discard seed"
@@ -1173,7 +1168,7 @@ msgstr "Seed elvetése"
 
 #: src/seedsigner/views/seed_views.py
 msgid "View seed words"
-msgstr "Seed szavak megtekintése"
+msgstr "Helyreállító szavak megtekintése"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Export as SeedQR"
@@ -1181,7 +1176,7 @@ msgstr "Exportálás SeedQR-ként"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Backup Seed"
-msgstr "Seed biztonsági mentése"
+msgstr "Seed mentése"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Export Xpub"
@@ -1189,30 +1184,28 @@ msgstr "Xpub exportálása"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Xpub QR Format"
-msgstr "Xpub QR formátumban"
+msgstr "Xpub QR-formátuma"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Xpub can be used to view all future transactions."
-msgstr "Az xpub segítségével az összes jövendőbeli tranzakció látható."
+msgstr "Az xpub birtokában minden jövőbeli tranzakció követhető."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Generating xpub..."
-msgstr "xpub létrehozása..."
+msgstr "Xpub származtatása..."
 
 #: src/seedsigner/views/seed_views.py
 msgid "You must keep your seed words private & away from all online devices."
-msgstr ""
-"Titokban kell tartania a seed szavakat és tartsa messze bármilyen online "
-"ezköztől."
+msgstr "Tartsa titokban a helyreállító szavakat, és ne vigye be őket online eszközre."
 
 #. Inserts the child index (e.g. "Child #0")
 #: src/seedsigner/views/seed_views.py
 msgid "Child #{}"
-msgstr "{}. gyermek"
+msgstr "{}. származtatott seed"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Seed Words"
-msgstr "Seed szavak"
+msgstr "Helyreállító szavak"
 
 #: src/seedsigner/views/seed_views.py
 msgid "12 Words"
@@ -1224,19 +1217,19 @@ msgstr "24 szó"
 
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-85 Num Words"
-msgstr "BIP-85 Num szavak"
+msgstr "BIP85 szavak száma"
 
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-85 Index Error"
-msgstr "BIP-85 index hiba"
+msgstr "BIP85 indexhiba"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Invalid Child Index"
-msgstr "Helytelen gyermek index"
+msgstr "Érvénytelen index"
 
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-85 Child Index must be between 0 and 2^31-1."
-msgstr "A BIP-85 gyermek indexe kötelezően 0 és 2^31-1 között kell legyen."
+msgstr "A BIP85 származtatási index 0 és 2^31-1 közötti lehet."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Try again"
@@ -1248,7 +1241,7 @@ msgstr "Ellenőrzés"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Skip"
-msgstr "Átugrás"
+msgstr "Kihagyás"
 
 #. Inserts the word number (e.g. "Verify Word #1")
 #: src/seedsigner/views/seed_views.py
@@ -1257,30 +1250,30 @@ msgstr "{}. szó ellenőrzése"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Review seed words"
-msgstr "Seed szavak áttekintése"
+msgstr "Helyreállító szavak áttekintése"
 
 #. Inserts the word number and the word (e.g. "Word #1 is not "apple"!")
 #: src/seedsigner/views/seed_views.py
 msgid "Word #{} is not \"{}\"!"
-msgstr "A {}. szó nem \"{}\"!"
+msgstr "A(z) {}. szó nem „{}”!"
 
 #. User selected the wrong word during the mnemonic backup test (e.g.
 #. incorrectly said the 5th word was "zoo")
 #: src/seedsigner/views/seed_views.py
 msgid "Wrong Word!"
-msgstr "Helytelen szó!"
+msgstr "Hibás szó!"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Verification Error"
-msgstr "Igazolási hiba"
+msgstr "Ellenőrzési hiba"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Backup Verified"
-msgstr "Biztonsági mentés ellenőrizve"
+msgstr "Mentés ellenőrizve"
 
 #: src/seedsigner/views/seed_views.py
 msgid "All mnemonic backup words were successfully verified!"
-msgstr "Minden emlékezeterősítő tartalékszó sikeresen igazolva lett!"
+msgstr "A mentés összes helyreállító szava helyes!"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Standard: 25x25"
@@ -1300,18 +1293,16 @@ msgstr "Kompakt: 25x25"
 
 #: src/seedsigner/views/seed_views.py
 msgid "SeedQR Format"
-msgstr "SeedQR formátum"
+msgstr "SeedQR-formátum"
 
 #: src/seedsigner/views/seed_views.py
 msgid "SeedQR is your private key!"
-msgstr "A SeedQR a privát kulcsa!"
+msgstr "SeedQR = privát kulcs!"
 
 #: src/seedsigner/views/seed_views.py
 msgid ""
 "Never photograph or scan it into a device that connects to the internet."
-msgstr ""
-"Soha ne fotózza le vagy szkennelje be egy internetre csatlakoztatott "
-"eszközzel."
+msgstr "Soha ne fényképezze le vagy olvassa be internethez kapcsolódó eszközzel."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Confirm SeedQR"
@@ -1323,7 +1314,7 @@ msgstr "Megerősíti a SeedQR-t?"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Scan your SeedQR"
-msgstr "Szkennelje be a SeedQR-t"
+msgstr "Olvassa be a SeedQR-t."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Error!"
@@ -1331,7 +1322,7 @@ msgstr "Hiba!"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Your transcribed SeedQR does not match your original seed!"
-msgstr "Az átírt SeedQR nem egyezik meg az eredeti seed-del!"
+msgstr "A lemásolt SeedQR nem egyezik az eredeti seeddel!"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Review SeedQR"
@@ -1339,24 +1330,21 @@ msgstr "SeedQR áttekintése"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Your transcribed SeedQR could not be read!"
-msgstr "Az átírt SeedQR nem olvasható!"
+msgstr "A lemásolt SeedQR nem volt olvasható!"
 
 #: src/seedsigner/views/seed_views.py
 msgid ""
 "Your transcribed SeedQR successfully scanned and yielded the same seed."
-msgstr ""
-"Az átírt SeedQR sikeresen szkennelve lett és ugyan azt a seed-et teremtette."
+msgstr "A lemásolt SeedQR beolvasása sikeres, a seed egyezik az eredetivel."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Sig type can't be auto-detected from this address. Please specify:"
-msgstr ""
-"Az aláírás típusa nem kideríthető automatikusan ebből a címből. Kérem "
-"pontosítsa:"
+msgstr "A cím alapján az aláírástípus nem állapítható meg. Válasszon:"
 
 #. Option when scanning for a matching address; skips ten addresses ahead
 #: src/seedsigner/views/seed_views.py
 msgid "Skip 10"
-msgstr "Átugrás 10-zel"
+msgstr "10 kihagyása"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Cancel"
@@ -1373,12 +1361,11 @@ msgstr "Cím ellenőrzése"
 #. Multisig policy. For a "2 of 3" policy, "threshold" = 2; "n" = 3
 #: src/seedsigner/views/seed_views.py
 msgid "{threshold} of {n}"
-msgstr "{threshold} a {n} közül"
+msgstr "{n}-ből {threshold}"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Signing messages for custom derivation paths not supported"
-msgstr ""
-"Üzenetek aláírása saját származtatási útak segítségével nem támogatott"
+msgstr "Egyéni származtatási útvonallal az üzenetaláírás nem támogatott."
 
 #: src/seedsigner/views/settings_views.py
 msgid "Advanced"
@@ -1394,34 +1381,33 @@ msgstr "I/O teszt"
 
 #: src/seedsigner/views/settings_views.py
 msgid "Dev Options"
-msgstr "Dev Opciók"
+msgstr "Fejlesztői beállítások"
 
 #. Title of a warning dialog when configuring a setting that requires at least
 #. one option to be selected.
 #: src/seedsigner/views/settings_views.py
 msgid "Selection Required"
-msgstr "Kiválasztás szükséges"
+msgstr "Választás szükséges"
 
 #. The name of the setting being configured (e.g. "Script types") will be
 #. inserted.
 #: src/seedsigner/views/settings_views.py
 msgid "At least one option must be selected for \"{}\"."
-msgstr "Legalább egy lehetőséget ki kell válaszatni ehhez: \"{}\"."
+msgstr "A(z) „{}” beállításnál legalább egy lehetőséget válasszon."
 
 #. Text for the button that returns the user to the setting configuration
 #. screen.
 #: src/seedsigner/views/settings_views.py
 msgid "Return to setting"
-msgstr "Visszalépés a beállításokba"
+msgstr "Vissza a beállításhoz"
 
 #: src/seedsigner/views/settings_views.py
 msgid "Persistent Settings enabled. Settings saved to SD card."
-msgstr ""
-"Megmaradó beállítások engedélyezve. A beállítások mentve az SD-kártyára."
+msgstr "Tartós beállítások engedélyezve és az SD-kártyára mentve."
 
 #: src/seedsigner/views/settings_views.py
 msgid "Settings updated in temporary memory"
-msgstr "Beállítások frissítve az ideiglenes memóriában"
+msgstr "A beállítások a memóriában frissítve."
 
 #: src/seedsigner/views/tools_views.py
 msgid "New seed"
@@ -1449,7 +1435,7 @@ msgstr "24 szó"
 
 #: src/seedsigner/views/tools_views.py
 msgid "Mnemonic Length"
-msgstr "Emlékezeterősítő hossza"
+msgstr "Helyreállító szavak száma"
 
 #: src/seedsigner/views/tools_views.py
 msgid "Calculating..."
@@ -1468,12 +1454,12 @@ msgstr "24 szó ({} dobás)"
 #. Label to gather entropy through coin tosses
 #: src/seedsigner/views/tools_views.py
 msgid "Coin flip entropy"
-msgstr "Érmefeldobás entrópia"
+msgstr "Entrópia érmedobással"
 
 #. Label to gather entropy through user specified BIP-39 word
 #: src/seedsigner/views/tools_views.py
 msgid "Word selection entropy"
-msgstr "Szóválasztó entrópia"
+msgstr "Entrópia szóválasztással"
 
 #. Label to allow user to default entropy as all-zeros
 #: src/seedsigner/views/tools_views.py
@@ -1491,22 +1477,22 @@ msgstr "Seed betöltése"
 
 #: src/seedsigner/views/tools_views.py
 msgid "Scan wallet descriptor"
-msgstr "Tárca leírása szkennelése"
+msgstr "Tárcadeszkriptor beolvasása"
 
 #. label for addresses where others send us incoming payments
 #: src/seedsigner/views/tools_views.py
 msgid "Receive addresses"
-msgstr "fogadási címek"
+msgstr "Fogadási címek"
 
 #. label for addresses that collect the change from our own outgoing payments
 #: src/seedsigner/views/tools_views.py
 msgid "Change addresses"
-msgstr "visszajáró címek"
+msgstr "Visszajáró címek"
 
 #. Multisig policy. For a "2 / 3 multisig" policy, "threshold" = 2; "n" = 3
 #: src/seedsigner/views/tools_views.py
 msgid "{threshold} / {n} multisig"
-msgstr "{threshold} / {n} többaláírás"
+msgstr "{threshold}/{n} multisig"
 
 #. a status message that our payment addresses are being calculated
 #: src/seedsigner/views/tools_views.py
@@ -1515,27 +1501,27 @@ msgstr "Címek számítása..."
 
 #: src/seedsigner/views/tools_views.py
 msgid "Custom Derivation address explorer not yet implemented"
-msgstr "Saját származtatási címböngésző még nincs megvalósítva"
+msgstr "Egyéni származtatási útvonalak címböngészése még nem támogatott."
 
 #: src/seedsigner/views/tools_views.py
 msgid "Single sig descriptors not yet supported"
-msgstr "Egy aláírásos leírások még nincsenek témogatva"
+msgstr "Az egyaláírásos deszkriptorok még nem támogatottak."
 
 #: src/seedsigner/views/tools_views.py
 msgid "Receive Addrs"
-msgstr "fogadási címek"
+msgstr "Fogadási címek"
 
 #: src/seedsigner/views/tools_views.py
 msgid "Change Addrs"
-msgstr "visszajáró címek"
+msgstr "Visszajáró címek"
 
 #: src/seedsigner/views/view.py
 msgid "Scan"
-msgstr "Szkennelés"
+msgstr "QR-olvasás"
 
 #: src/seedsigner/views/view.py
 msgid "Seeds"
-msgstr "Seed-ek"
+msgstr "Seedek"
 
 #: src/seedsigner/views/view.py
 msgid "Restart"
@@ -1547,15 +1533,15 @@ msgstr "Kikapcsolás"
 
 #: src/seedsigner/views/view.py
 msgid "Reset / Power"
-msgstr "Visszaállítás / Áram"
+msgstr "Újraindítás / Kikapcsolás"
 
 #: src/seedsigner/views/view.py
 msgid "This is still on our to-do list!"
-msgstr "Ez még mindíg a to-do listánkon van!"
+msgstr "Ez a funkció még fejlesztés alatt áll!"
 
 #: src/seedsigner/views/view.py
 msgid "Work In Progress"
-msgstr "Folyamatban lévő munka"
+msgstr "Fejlesztés alatt"
 
 #: src/seedsigner/views/view.py
 msgid "Not Yet Implemented"
@@ -1569,19 +1555,17 @@ msgstr "Vissza a főmenübe"
 #. derivation path
 #: src/seedsigner/views/view.py
 msgid "Network Mismatch"
-msgstr "Hálózati eltérés"
+msgstr "Eltérő hálózat"
 
 #. Button option to alter a setting
 #: src/seedsigner/views/view.py
 msgid "Change Setting"
-msgstr "Beállítás megváltoztatása"
+msgstr "Beállítás módosítása"
 
 #. "network" will be mainnet/testnet/regtest.
 #: src/seedsigner/views/view.py
 msgid "Current network setting ({network}) doesn't match {derivation_path}."
-msgstr ""
-"A jelenlegi hálózati beállítás ({network}) nem egyezik ezzel: "
-"{derivation_path}."
+msgstr "A hálózat ({network}) nem egyezik a származtatási útvonallal: {derivation_path}."
 
 #: src/seedsigner/views/view.py
 msgid "System Error"
@@ -1597,9 +1581,7 @@ msgstr "A kamera nem elérhető"
 
 #: src/seedsigner/views/view.py
 msgid "Disconnect power and check for a loose camera connection."
-msgstr ""
-"Kapcsolja ki a tápellátást, és ellenőrizze, hogy nincs-e meglazult "
-"kameracsatlakozás."
+msgstr "Szakítsa meg a tápellátást, és ellenőrizze a kamera csatlakozását."
 
 #: src/seedsigner/views/view.py
 msgid "Update setting"
@@ -1609,20 +1591,20 @@ msgstr "Beállítás frissítése"
 #. currently...)
 #: src/seedsigner/views/view.py
 msgid "\"{}\" is currently disabled in Settings."
-msgstr "\"{}\" beállítás jelenleg le van tiltva."
+msgstr "A(z) „{}” jelenleg le van tiltva a beállításokban."
 
 #: src/seedsigner/views/view.py
 msgid "Option Disabled"
-msgstr "Lehetőség letiltva"
+msgstr "Letiltott lehetőség"
 
 #: src/seedsigner/views/view.py
 msgid "Action Required"
-msgstr "intézkedés szükséges"
+msgstr "Beavatkozás szükséges"
 
 #: src/seedsigner/views/view.py
 msgid ""
 "You must remove the\n"
 "MicroSD card to continue."
 msgstr ""
-"Távolítsa el a MicroSD\n"
-"Kártyát a folytatáshoz."
+"A folytatáshoz távolítsa\n"
+"el a microSD-kártyát."

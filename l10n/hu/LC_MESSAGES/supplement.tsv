@@ -1,0 +1,51 @@
+(no data)	(nincs adat)
+Collecting entropy frames	Entrópia gyűjtése képkockákból
+Descriptor Mismatch	Eltérő deszkriptor
+Distant Address	Távoli címindex
+Distant index {}	Távoli index: {}
+Entropy collection failed. Expected {expected} preview frames, got {actual}	Entrópiagyűjtési hiba: {expected} helyett {actual} képkocka érkezett.
+Funds return to an address far beyond the ones being spent. Your wallet may not find them.	Az összeg távoli saját címre kerül. Lehet, hogy a tárca nem találja meg.
+High Fee!	Magas díj!
+Inputs from multiple wallets: cannot complete verification for this script type.	Több tárcából származó bemenetek: ez a szkripttípus nem ellenőrizhető teljesen.
+Likely an Attack!	Támadás gyanúja!
+None of the inputs in this transaction are controlled by this seed.	Ez a seed a tranzakció egyik bemenetéhez sem tartozik.
+OP_RETURN (#{})	OP_RETURN (#{})
+Seed Can't Sign	A seed nem tud aláírni
+The descriptor matches the transaction's inputs, but not its {} address.	A deszkriptor illik a bemenetekhez, de a(z) {} címhez nem.
+The transaction's change/self-transfer output is not going back to your wallet.	A tranzakció visszajáró vagy saját címre szánt kimenete nem a tárcájába kerül.
+This address can't be verified as yours unless you scan your descriptor.	A deszkriptor beolvasása nélkül nem igazolható, hogy a cím az Öné.
+This descriptor is not for the wallet this transaction spends from.	Ez a deszkriptor nem ahhoz a tárcához tartozik, amelyből a tranzakció költ.
+This device can't verify addresses with this descriptor.	Az eszköz ezzel a deszkriptorral nem tud címeket ellenőrizni.
+This transaction burns these sats in OP_RETURN outputs. They can never be spent.	A tranzakció OP_RETURN kimenetekben égeti el ezeket a satokat. Többé nem költhetők el.
+This transaction claims taproot and non-taproot keys for the same script.	A tranzakció ugyanahhoz a szkripthez Taproot és nem Taproot kulcsokat ad meg.
+This transaction claims too many keys for one of its outputs.	A tranzakció túl sok kulcsot ad meg az egyik kimenethez.
+This transaction has a fee higher than {}%% of the total output value (excluding change).	A díj meghaladja a kimenetek összértékének {}%%-át (visszajáró nélkül).
+This transaction has an output whose keys are not properly sorted. BIP-67 compliance is required.	Az egyik kimenet kulcsainak sorrendje hibás. BIP67 szerinti sorrend szükséges.
+This transaction incorrectly claims that one of its inputs belongs to this seed.	A tranzakció tévesen állítja, hogy az egyik bemenet ehhez a seedhez tartozik.
+This transaction is missing required data for one of its inputs.	Az egyik bemenet kötelező adatai hiányoznak.
+This transaction left out a script that one of its inputs needs.	Az egyik bemenet szükséges szkriptje hiányzik.
+This transaction misrepresents where one of its outputs pays.	A tranzakció tévesen adja meg az egyik kimenet célját.
+This transaction misrepresents which keys own an input.	A tranzakció tévesen adja meg egy bemenethez tartozó kulcsokat.
+This transaction needs a taproot script path signature.	A tranzakcióhoz Taproot szkriptútvonalas aláírás szükséges.
+This transaction supplied an extra script for one of its inputs.	Az egyik bemenethez felesleges szkriptet adtak meg.
+This transaction supplied the wrong script for one of its inputs.	Az egyik bemenethez hibás szkriptet adtak meg.
+This transaction uses a key of yours that this device will not sign with.	A tranzakció olyan saját kulcsot használ, amellyel az eszköz nem ír alá.
+This transaction's OP_RETURN data is malformed.	A tranzakció OP_RETURN adatai hibás formátumúak.
+This transaction's input amounts cannot be verified, so its fee cannot be trusted.	A bemeneti összegek nem ellenőrizhetők, ezért a díj nem tekinthető megbízhatónak.
+This transaction's outputs send more than its inputs provide.	A kimenetek összege meghaladja a bemenetek összegét.
+Transaction Problem	Tranzakciós probléma
+Unsafe Derivation Path	Nem biztonságos útvonal
+Unsupported Descriptor	Nem kezelt deszkriptor
+Unverified Change	Nem ellenőrzött visszajáró
+Unverified Self-Transfer	Nem ellenőrzött saját cím
+Version	Verzió
+Wrong Descriptor	Nem megfelelő deszkriptor
+burned	elégetve
+burns {} sats	{} sat elégetése
+{}\nfailed our safety checks.	{}\nnem felelt meg a biztonsági ellenőrzésnek.
+{} bytes not shown	{} bájt nincs megjelenítve
+{} sats	{} sat
+{}/{}	{}/{}
+Power	Kikapcsolás
+Camera	Kamera
+Dice	Kocka
