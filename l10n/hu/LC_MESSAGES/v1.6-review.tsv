@@ -1,0 +1,37 @@
+English	V1.5 Hungarian	V1.6 Hungarian
+Self-Transfer	Saját tárcába utalás	Saját címre utalás
+self-transfer	saját fogadási	saját
+Custom Extension	Egyéni kiterjesztés	Electrum-jelmondat
+Checksum failure; not a valid seed phrase.	Hibás ellenőrzőösszeg. Érvénytelen helyreállító kifejezés.	Hibás ellenőrzőösszeg. Érvénytelen helyreállító szósor.
+Invalid Mnemonic!	Érvénytelen helyreállító kifejezés!	Érvénytelen helyreállító szósor!
+Distant Address	Távoli címindex	Túl magas címindex
+Distant index {}	Távoli index: {}	Magas index: {}
+Your Change	Visszajáró összege	Visszajáró összeg
+Policy	Aláírási szabály	Aláírási feltétel
+BIP-85 Num Words	BIP85 szavak száma	BIP-85 szószám
+Threshold at 0.01	Küszöbérték: 0,01	Küszöbérték: 0,01 BTC
+Persistent settings	Tartós beállítások	Beállítások megőrzése
+Persistent Settings enabled. Settings saved to SD card.	Tartós beállítások engedélyezve és az SD-kártyára mentve.	A beállítások megőrzése engedélyezve. Mentés az SD-kártyára megtörtént.
+Dice	Kocka	Kockadobás
+Unsupported Descriptor	Nem kezelt deszkriptor	Nem támogatott típus
+BIP-39 Passphrase	BIP39 jelmondat	BIP-39-jelmondat
+BIP-39 passphrase	BIP39 jelmondat	BIP-39-jelmondat
+BIP-39 wordlist indices	BIP39 szólista indexei	BIP-39-szólista indexei
+BIP-85 Child Index must be between 0 and 2^31-1.	A BIP85 származtatási index 0 és 2^31-1 közötti lehet.	A BIP-85 származtatási indexe 0 és 2^31-1 közötti lehet.
+BIP-85 Index	BIP85 index	BIP-85-index
+BIP-85 Index Error	BIP85 indexhiba	Hibás BIP-85-index
+BIP-85 child seed	BIP85 származtatott seed	BIP-85 származtatott seed
+BIP-85 child seeds	BIP85 származtatott seedek	BIP-85 származtatott seedek
+This transaction has an output whose keys are not properly sorted. BIP-67 compliance is required.	Az egyik kimenet kulcsainak sorrendje hibás. BIP67 szerinti sorrend szükséges.	Az egyik kimenet kulcsainak sorrendje hibás. BIP-67 szerinti sorrend szükséges.
+Final Word: "{}"	Utolsó szó: "{}"	Utolsó szó: „{}”
+Xpub can be used to view all future transactions.	Az xpub birtokában minden jövőbeli tranzakció követhető.	Az xpub alapján követhetők a hozzá tartozó jövőbeli tranzakciók.
+Current network setting ({network}) doesn't match {derivation_path}.	A hálózat ({network}) nem egyezik a származtatási útvonallal: {derivation_path}.	A beállított hálózathoz ({network}) nem illik a származtatási útvonal: {derivation_path}.
+Funds return to an address far beyond the ones being spent. Your wallet may not find them.	Az összeg távoli saját címre kerül. Lehet, hogy a tárca nem találja meg.	Az összeg a felhasznált címeknél jóval magasabb indexű saját címre kerül. Lehet, hogy a tárca nem találja meg.
+The descriptor matches the transaction's inputs, but not its {} address.	A deszkriptor illik a bemenetekhez, de a(z) {} címhez nem.	A deszkriptor megfelel a tranzakció bemeneteinek, de a(z) {} címének nem.
+This transaction has a fee higher than {}%% of the total output value (excluding change).	A díj meghaladja a kimenetek összértékének {}%%-át (visszajáró nélkül).	A díj nagyobb, mint a kimenetek összértékének {}%%-a (a visszajáró nélkül).
+Seed Can't Sign	A seed nem tud aláírni	Nem megfelelő seed
+Skip 10	10 kihagyása	Ugrás 10 címmel
+Next {}	Következő {}	Következő {} cím
+Begin {}x{}	{}x{} kezdése	{}×{} kezdése
+Proceed anyway	[missing]	Mégis folytatom
+Select a different seed	[missing]	Másik seed kiválasztása
