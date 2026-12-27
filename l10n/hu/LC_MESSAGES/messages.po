@@ -1423,7 +1423,7 @@ msgstr "Cím ellenőrzése"
 
 #: src/seedsigner/views/tools_views.py src/seedsigner/views/view.py
 msgid "Tools"
-msgstr "Ezközök"
+msgstr "Eszközök"
 
 #: src/seedsigner/views/tools_views.py
 msgid "12 words"

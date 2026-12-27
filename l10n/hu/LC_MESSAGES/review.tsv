@@ -180,6 +180,7 @@ At least one option must be selected for "{}".	Legalább egy lehetőséget ki ke
 Return to setting	Visszalépés a beállításokba	Vissza a beállításhoz
 Persistent Settings enabled. Settings saved to SD card.	Megmaradó beállítások engedélyezve. A beállítások mentve az SD-kártyára.	Tartós beállítások engedélyezve és az SD-kártyára mentve.
 Settings updated in temporary memory	Beállítások frissítve az ideiglenes memóriában	A beállítások a memóriában frissítve.
+Tools	Ezközök	Eszközök
 Mnemonic Length	Emlékezeterősítő hossza	Helyreállító szavak száma
 Coin flip entropy	Érmefeldobás entrópia	Entrópia érmedobással
 Word selection entropy	Szóválasztó entrópia	Entrópia szóválasztással
