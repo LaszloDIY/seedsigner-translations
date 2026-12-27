@@ -98,7 +98,7 @@ msgstr "..."
 #: src/seedsigner/gui/screens/psbt_screens.py
 #: src/seedsigner/views/psbt_views.py
 msgid "self-transfer"
-msgstr "saját fogadási"
+msgstr "saját"
 
 #: src/seedsigner/gui/screens/psbt_screens.py
 msgid "recipient 1"
@@ -277,7 +277,7 @@ msgstr "Helyreállító szavak: {}/{}"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "BIP-85 Index"
-msgstr "BIP85 index"
+msgstr "BIP-85-index"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Verify Backup?"
@@ -322,7 +322,7 @@ msgstr "xpub"
 #: src/seedsigner/models/settings_definition.py
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-39 Passphrase"
-msgstr "BIP39 jelmondat"
+msgstr "BIP-39-jelmondat"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Verify Passphrase"
@@ -342,7 +342,7 @@ msgstr "Standard"
 #. Briefly explains the Standard SeedQR data format
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "BIP-39 wordlist indices"
-msgstr "BIP39 szólista indexei"
+msgstr "BIP-39-szólista indexei"
 
 #. Refers to the SeedQR type: Standard or Compact
 #: src/seedsigner/gui/screens/seed_screens.py
@@ -361,7 +361,7 @@ msgstr "SeedQR lemásolása"
 #. Refers to the QR code size: 21x21, 25x25, or 29x29
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Begin {}x{}"
-msgstr "{}x{} kezdése"
+msgstr "{}×{} kezdése"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "click to exit"
@@ -409,7 +409,7 @@ msgstr "Deszkriptor betöltve"
 #. Label for the multisig wallet's signing policy (e.g. 2-of-3)
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Policy"
-msgstr "Aláírási szabály"
+msgstr "Aláírási feltétel"
 
 #: src/seedsigner/gui/screens/seed_screens.py
 msgid "Signing Keys"
@@ -557,7 +557,7 @@ msgstr "Ellenőrzőösszeg"
 #. labeled presentation of the last word in a BIP-39 mnemonic seed phrase.
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "Final Word: \"{}\""
-msgstr "Utolsó szó: \"{}\""
+msgstr "Utolsó szó: „{}”"
 
 #. a label for the last word of a 12-word BIP-39 mnemonic seed phrase
 #: src/seedsigner/gui/screens/tools_screens.py
@@ -583,7 +583,7 @@ msgstr "Tárcadeszkriptor"
 #. Insert the number of addrs displayed per screen (e.g. "Next 10")
 #: src/seedsigner/gui/screens/tools_screens.py
 msgid "Next {}"
-msgstr "Következő {}"
+msgstr "Következő {} cím"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Enabled"
@@ -622,7 +622,7 @@ msgstr "BTC"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Threshold at 0.01"
-msgstr "Küszöbérték: 0,01"
+msgstr "Küszöbérték: 0,01 BTC"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "BTC | sats hybrid"
@@ -723,7 +723,7 @@ msgstr "Az SD-kártya eltávolításáig"
 #. Terminology used by Electrum seeds; equivalent to BIP-39 passphrase
 #: src/seedsigner/models/settings_definition.py
 msgid "Custom Extension"
-msgstr "Egyéni kiterjesztés"
+msgstr "Electrum-jelmondat"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Language"
@@ -735,7 +735,7 @@ msgstr "Helyreállító szavak nyelve"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Persistent settings"
-msgstr "Tartós beállítások"
+msgstr "Beállítások megőrzése"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Denomination display"
@@ -767,7 +767,7 @@ msgstr "Xpub részleteinek megjelenítése"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "BIP-39 passphrase"
-msgstr "BIP39 jelmondat"
+msgstr "BIP-39-jelmondat"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Camera rotation"
@@ -779,7 +779,7 @@ msgstr "Kompakt SeedQR"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "BIP-85 child seeds"
-msgstr "BIP85 származtatott seedek"
+msgstr "BIP-85 származtatott seedek"
 
 #: src/seedsigner/models/settings_definition.py
 msgid "Electrum seeds"
@@ -911,11 +911,11 @@ msgstr "Multisig visszajáró ellenőrzése"
 #. The amount you're receiving back from the transaction
 #: src/seedsigner/views/psbt_views.py
 msgid "Your Change"
-msgstr "Visszajáró összege"
+msgstr "Visszajáró összeg"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Self-Transfer"
-msgstr "Saját tárcába utalás"
+msgstr "Saját címre utalás"
 
 #: src/seedsigner/views/psbt_views.py
 msgid "Verify multisig addr"
@@ -1087,11 +1087,11 @@ msgstr "Elvetés"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Invalid Mnemonic!"
-msgstr "Érvénytelen helyreállító kifejezés!"
+msgstr "Érvénytelen helyreállító szósor!"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Checksum failure; not a valid seed phrase."
-msgstr "Hibás ellenőrzőösszeg. Érvénytelen helyreállító kifejezés."
+msgstr "Hibás ellenőrzőösszeg. Érvénytelen helyreállító szósor."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Done"
@@ -1160,7 +1160,7 @@ msgstr "Seed mentése"
 
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-85 child seed"
-msgstr "BIP85 származtatott seed"
+msgstr "BIP-85 származtatott seed"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Discard seed"
@@ -1188,7 +1188,7 @@ msgstr "Xpub QR-formátuma"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Xpub can be used to view all future transactions."
-msgstr "Az xpub birtokában minden jövőbeli tranzakció követhető."
+msgstr "Az xpub alapján követhetők a hozzá tartozó jövőbeli tranzakciók."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Generating xpub..."
@@ -1217,11 +1217,11 @@ msgstr "24 szó"
 
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-85 Num Words"
-msgstr "BIP85 szavak száma"
+msgstr "BIP-85 szószám"
 
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-85 Index Error"
-msgstr "BIP85 indexhiba"
+msgstr "Hibás BIP-85-index"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Invalid Child Index"
@@ -1229,7 +1229,7 @@ msgstr "Érvénytelen index"
 
 #: src/seedsigner/views/seed_views.py
 msgid "BIP-85 Child Index must be between 0 and 2^31-1."
-msgstr "A BIP85 származtatási index 0 és 2^31-1 közötti lehet."
+msgstr "A BIP-85 származtatási indexe 0 és 2^31-1 közötti lehet."
 
 #: src/seedsigner/views/seed_views.py
 msgid "Try again"
@@ -1344,7 +1344,7 @@ msgstr "A cím alapján az aláírástípus nem állapítható meg. Válasszon:"
 #. Option when scanning for a matching address; skips ten addresses ahead
 #: src/seedsigner/views/seed_views.py
 msgid "Skip 10"
-msgstr "10 kihagyása"
+msgstr "Ugrás 10 címmel"
 
 #: src/seedsigner/views/seed_views.py
 msgid "Cancel"
@@ -1403,7 +1403,7 @@ msgstr "Vissza a beállításhoz"
 
 #: src/seedsigner/views/settings_views.py
 msgid "Persistent Settings enabled. Settings saved to SD card."
-msgstr "Tartós beállítások engedélyezve és az SD-kártyára mentve."
+msgstr "A beállítások megőrzése engedélyezve. Mentés az SD-kártyára megtörtént."
 
 #: src/seedsigner/views/settings_views.py
 msgid "Settings updated in temporary memory"
@@ -1565,7 +1565,7 @@ msgstr "Beállítás módosítása"
 #. "network" will be mainnet/testnet/regtest.
 #: src/seedsigner/views/view.py
 msgid "Current network setting ({network}) doesn't match {derivation_path}."
-msgstr "A hálózat ({network}) nem egyezik a származtatási útvonallal: {derivation_path}."
+msgstr "A beállított hálózathoz ({network}) nem illik a származtatási útvonal: {derivation_path}."
 
 #: src/seedsigner/views/view.py
 msgid "System Error"
@@ -1627,12 +1627,12 @@ msgstr "Eltérő deszkriptor"
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/psbt_views.py
 msgid "Distant Address"
-msgstr "Távoli címindex"
+msgstr "Túl magas címindex"
 
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: gui/screens/psbt_screens.py
 msgid "Distant index {}"
-msgstr "Távoli index: {}"
+msgstr "Magas index: {}"
 
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/tools_views.py
@@ -1642,7 +1642,7 @@ msgstr "Entrópiagyűjtési hiba: {expected} helyett {actual} képkocka érkezet
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/psbt_views.py
 msgid "Funds return to an address far beyond the ones being spent. Your wallet may not find them."
-msgstr "Az összeg távoli saját címre kerül. Lehet, hogy a tárca nem találja meg."
+msgstr "Az összeg a felhasznált címeknél jóval magasabb indexű saját címre kerül. Lehet, hogy a tárca nem találja meg."
 
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/psbt_views.py
@@ -1672,12 +1672,12 @@ msgstr "OP_RETURN (#{})"
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/psbt_views.py
 msgid "Seed Can't Sign"
-msgstr "A seed nem tud aláírni"
+msgstr "Nem megfelelő seed"
 
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/psbt_views.py
 msgid "The descriptor matches the transaction's inputs, but not its {} address."
-msgstr "A deszkriptor illik a bemenetekhez, de a(z) {} címhez nem."
+msgstr "A deszkriptor megfelel a tranzakció bemeneteinek, de a(z) {} címének nem."
 
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/psbt_views.py
@@ -1717,12 +1717,12 @@ msgstr "A tranzakció túl sok kulcsot ad meg az egyik kimenethez."
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/psbt_views.py
 msgid "This transaction has a fee higher than {}%% of the total output value (excluding change)."
-msgstr "A díj meghaladja a kimenetek összértékének {}%%-át (visszajáró nélkül)."
+msgstr "A díj nagyobb, mint a kimenetek összértékének {}%%-a (a visszajáró nélkül)."
 
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/psbt_views.py
 msgid "This transaction has an output whose keys are not properly sorted. BIP-67 compliance is required."
-msgstr "Az egyik kimenet kulcsainak sorrendje hibás. BIP67 szerinti sorrend szükséges."
+msgstr "Az egyik kimenet kulcsainak sorrendje hibás. BIP-67 szerinti sorrend szükséges."
 
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/psbt_views.py
@@ -1797,7 +1797,7 @@ msgstr "Nem biztonságos útvonal"
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/seed_views.py
 msgid "Unsupported Descriptor"
-msgstr "Nem kezelt deszkriptor"
+msgstr "Nem támogatott típus"
 
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: views/psbt_views.py
@@ -1810,7 +1810,7 @@ msgid "Unverified Self-Transfer"
 msgstr "Nem ellenőrzött saját cím"
 
 #. Local review draft; not yet in upstream Hungarian catalog.
-#: gui/screens/settings_screens.py
+#: gui/screens/settings_screens.py views/settings_views.py
 msgid "Version"
 msgstr "Verzió"
 
@@ -1862,4 +1862,14 @@ msgstr "Kamera"
 #. Local review draft; not yet in upstream Hungarian catalog.
 #: Professional UI custom menu
 msgid "Dice"
-msgstr "Kocka"
+msgstr "Kockadobás"
+
+#. Local review draft; not yet in upstream Hungarian catalog.
+#: views/psbt_views.py
+msgid "Proceed anyway"
+msgstr "Mégis folytatom"
+
+#. Local review draft; not yet in upstream Hungarian catalog.
+#: views/psbt_views.py
+msgid "Select a different seed"
+msgstr "Másik seed kiválasztása"

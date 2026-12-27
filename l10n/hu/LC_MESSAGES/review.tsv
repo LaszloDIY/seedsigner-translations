@@ -7,7 +7,7 @@ SD card inserted	SD kártya észlelve	SD-kártya behelyezve
 input 1	bemenet 1	1. bemenet
 input 2	bemenet 2	2. bemenet
 input {}	bemenet {}	{}. bemenet
-self-transfer	öntranszfer	saját fogadási
+self-transfer	öntranszfer	saját
 recipient 1	címzett 1	1. címzett
 recipient {}	címzett {}	{}. címzett
 Transaction Math	Tranzakció számítás	Tranzakció összegei
@@ -23,25 +23,26 @@ Just Unplug It	Csak húzza ki	Húzza ki a tápkábelt
 It is safe to disconnect power at any time.	Az áramellátás bármely pillanatban biztonságosan megszüntethető.	A tápellátás bármikor biztonságosan megszakítható.
 fingerprint	ujjlenyomat	kulcsujjlenyomat
 Seed Words: {}/{}	Seed szavak: {}/{}	Helyreállító szavak: {}/{}
-BIP-85 Index	BIP-85 index	BIP85 index
+BIP-85 Index	BIP-85 index	BIP-85-index
 Verify Backup?	Biztonsági mentés ellenőrzése?	Ellenőrzi a mentést?
 Optionally verify that your mnemonic backup is correct.	Opcionálisan ellenőrizze, hogy a emlékezeterősítő biztonság mentése helyes.	Ellenőrizheti, hogy a helyreállító szavak mentése helyes-e.
 Derivation Path	Származtatási út	Származtatási útvonal
 Xpub Details	Xpub részletek	Xpub részletei
 Fingerprint	Ujjlenyomat	Kulcsujjlenyomat
 Xpub	Xpub	xpub
-BIP-39 Passphrase	BIP-39 jelszó	BIP39 jelmondat
+BIP-39 Passphrase	BIP-39 jelszó	BIP-39-jelmondat
 Verify Passphrase	Jelszó ellenőrzése	Jelmondat ellenőrzése
 changes fingerprint	ujjlenyomatot módosít	módosítja a kulcsujjlenyomatot
-BIP-39 wordlist indices	A BIP-39 szólista indexei	BIP39 szólista indexei
+BIP-39 wordlist indices	A BIP-39 szólista indexei	BIP-39-szólista indexei
 Raw entropy bits	Nyers entrópia bitek	Nyers entrópiabitek
 Transcribe SeedQR	SeedQR átírása	SeedQR lemásolása
+Begin {}x{}	{}x{} kezdése	{}×{} kezdése
 click to exit	Kattintson a kilépéshez	gombnyomásra kilép
 Optionally scan your transcribed SeedQR to confirm that it reads back correctly.	Opcionálisan szkennelje a lemásolt SeedQR-t és igazolja annak hitelességét.	Beolvashatja a lemásolt SeedQR-t, hogy ellenőrizze az olvashatóságát.
 Multisig Verification	Többaláírás ellenőrzése	Multisig-ellenőrzés
 Load your multisig wallet descriptor to verify your receive/self-transfer or change address.	Töltse be a többaláírásos tárca leírót a fogadási/öntranszfer vagy visszajáró cím hitelesítéséhez.	A fogadási (saját) vagy visszajáró cím ellenőrzéséhez töltse be a multisig tárcadeszkriptort.
 Descriptor Loaded	Tárcaleíró betöltve	Deszkriptor betöltve
-Policy	Szabály	Aláírási szabály
+Policy	Szabály	Aláírási feltétel
 Signing Keys	Aláíró kulcsok	Aláírókulcsok
 derivation path	származtatási út	származtatási útvonal
 Clear	Tisztitás	Törlés
@@ -54,10 +55,12 @@ Build Final Word	Utolsó szó építése	Utolsó szó kiszámítása
 The {mnemonic_length}th word is built from {num_bits} more entropy bits plus auto-calculated checksum.	A {mnemonic_length}. szó még {num_bits} entrópia bitből és a kiszámított ellenőrzőösszegből épül.	A(z) {mnemonic_length}. szó további {num_bits} entrópiabitből és automatikusan számított ellenőrzőösszegből áll.
 Your input: "{}"	Bemeneted: "{}"	A megadott érték: „{}”
 Checksum	Ellenőrző összeg	Ellenőrzőösszeg
+Final Word: "{}"	Utolsó szó: "{}"	Utolsó szó: „{}”
 Wallet descriptor	Tárca leírása	Tárcadeszkriptor
+Next {}	Következő {}	Következő {} cím
 Prompt	Bemenet	Rákérdezés
 Specter legacy	Specter régi	Specter (régi)
-Threshold at 0.01	Küszöb 0.01-nél	Küszöbérték: 0,01
+Threshold at 0.01	Küszöb 0.01-nél	Küszöbérték: 0,01 BTC
 BTC | sats hybrid	BTC | sat-ok hibrid	BTC / sat vegyesen
 Store Settings on SD card	Beállítások mentése az SD kártyára	Beállítások mentése SD-kártyára
 Insert SD card to enable	Helyezzen be SD kártyát az engedélyezéshez	Helyezzen be SD-kártyát az engedélyezéshez.
@@ -66,17 +69,17 @@ Native Segwit	Native Segwit	Native SegWit
 Nested Segwit	Nested Segwit	Nested SegWit
 Custom Derivation	Saját származtatás	Egyéni származtatás
 Until SD removed	Amíg az SD kártya nincs eltávolítva	Az SD-kártya eltávolításáig
-Custom Extension	Saját kiterjesztés	Egyéni kiterjesztés
+Custom Extension	Saját kiterjesztés	Electrum-jelmondat
 Mnemonic language	Emlékezeterősítő nyelv	Helyreállító szavak nyelve
-Persistent settings	Megmaradó beállítások	Tartós beállítások
+Persistent settings	Megmaradó beállítások	Beállítások megőrzése
 Denomination display	Címletkijelző	Összeg egysége
 Bitcoin network	Bitcoin hálózat	Bitcoin-hálózat
 QR code density	QR kód sűrűsége	QR-kód sűrűsége
 Xpub QR format	Xpub QR formátum	Xpub QR-formátuma
 Show xpub details	Xpub részletei megjelenítése	Xpub részleteinek megjelenítése
-BIP-39 passphrase	BIP-39 jelszó	BIP39 jelmondat
+BIP-39 passphrase	BIP-39 jelszó	BIP-39-jelmondat
 Camera rotation	Kamera elforgatás	Kamera elforgatása
-BIP-85 child seeds	BIP-85 gyermek seed-ek	BIP85 származtatott seedek
+BIP-85 child seeds	BIP-85 gyermek seed-ek	BIP-85 származtatott seedek
 Electrum seeds	Electrum seed-ek	Electrum seedek
 Native Segwit only	Kizárólag Native Segwit	Csak Native SegWit
 MicroSD notification duration	MicroSD értesítés időtartama	MicroSD-értesítés időtartama
@@ -95,8 +98,8 @@ This transaction spends its entire input value. No change is coming back to your
 Will Send	Küldeni fog	Küldendő összeg
 Skip verification	Igazolás átugrása	Ellenőrzés kihagyása
 Verify multisig change	Többaláírásos visszajáró hitelesítése	Multisig visszajáró ellenőrzése
-Your Change	Az Ön visszajárója	Visszajáró összege
-Self-Transfer	Öntranszfer	Saját tárcába utalás
+Your Change	Az Ön visszajárója	Visszajáró összeg
+Self-Transfer	Öntranszfer	Saját címre utalás
 Verify multisig addr	Többaláírásos cím hitelesítése	Multisig cím ellenőrzése
 Verifying Self-Transfer...	Öntranszfer ellenőrzése...	Saját cím ellenőrzése...
 Transaction's {} address could not be verified from wallet descriptor.	A tranzakció {} címét nem lehetett leellenőrizni a tárca leíró segítségével.	A tranzakció {} címét nem sikerült ellenőrizni a tárcadeszkriptor alapján.
@@ -128,8 +131,8 @@ Select seed to sign with	Válasszon ki egy seed-et amivel aláír	Seed kiválasz
 Scan a SeedQR	SeedQR szkennelése	SeedQR beolvasása
 Create a seed	Seed készítése	Seed létrehozása
 Seed Word #{}	{}. seed szó	{}. helyreállító szó
-Invalid Mnemonic!	Helytelen emlékezeterősítő!	Érvénytelen helyreállító kifejezés!
-Checksum failure; not a valid seed phrase.	Ellenőrzőösszegi hiba; helytelen seed kifejezés.	Hibás ellenőrzőösszeg. Érvénytelen helyreállító kifejezés.
+Invalid Mnemonic!	Helytelen emlékezeterősítő!	Érvénytelen helyreállító szósor!
+Checksum failure; not a valid seed phrase.	Ellenőrzőösszegi hiba; helytelen seed kifejezés.	Hibás ellenőrzőösszeg. Érvénytelen helyreállító szósor.
 Edit passphrase	Jelszó megváltoztatása	Jelmondat módosítása
 Discard passphrase	Jelszó elvetése	Jelmondat elvetése
 Skip passphrase	Jelszó átugrása	Jelmondat kihagyása
@@ -143,19 +146,19 @@ Electrum Warning	Electrum figyelmeztetés	Electrum-figyelmeztetés
 Some features are disabled for Electrum seeds.	Valamely funkciók nem elérhetőek Electrum seed-ekhez.	Egyes funkciók Electrum seedekkel nem érhetők el.
 Scan transaction	Tranzakció szkennelése	Tranzakció beolvasása
 Backup seed	Seed biztonsági mentése	Seed mentése
-BIP-85 child seed	BIP-85 gyermek seed	BIP85 származtatott seed
+BIP-85 child seed	BIP-85 gyermek seed	BIP-85 származtatott seed
 View seed words	Seed szavak megtekintése	Helyreállító szavak megtekintése
 Backup Seed	Seed biztonsági mentése	Seed mentése
 Xpub QR Format	Xpub QR formátumban	Xpub QR-formátuma
-Xpub can be used to view all future transactions.	Az xpub segítségével az összes jövendőbeli tranzakció látható.	Az xpub birtokában minden jövőbeli tranzakció követhető.
+Xpub can be used to view all future transactions.	Az xpub segítségével az összes jövendőbeli tranzakció látható.	Az xpub alapján követhetők a hozzá tartozó jövőbeli tranzakciók.
 Generating xpub...	xpub létrehozása...	Xpub származtatása...
 You must keep your seed words private & away from all online devices.	Titokban kell tartania a seed szavakat és tartsa messze bármilyen online ezköztől.	Tartsa titokban a helyreállító szavakat, és ne vigye be őket online eszközre.
 Child #{}	{}. gyermek	{}. származtatott seed
 Seed Words	Seed szavak	Helyreállító szavak
-BIP-85 Num Words	BIP-85 Num szavak	BIP85 szavak száma
-BIP-85 Index Error	BIP-85 index hiba	BIP85 indexhiba
+BIP-85 Num Words	BIP-85 Num szavak	BIP-85 szószám
+BIP-85 Index Error	BIP-85 index hiba	Hibás BIP-85-index
 Invalid Child Index	Helytelen gyermek index	Érvénytelen index
-BIP-85 Child Index must be between 0 and 2^31-1.	A BIP-85 gyermek indexe kötelezően 0 és 2^31-1 között kell legyen.	A BIP85 származtatási index 0 és 2^31-1 közötti lehet.
+BIP-85 Child Index must be between 0 and 2^31-1.	A BIP-85 gyermek indexe kötelezően 0 és 2^31-1 között kell legyen.	A BIP-85 származtatási indexe 0 és 2^31-1 közötti lehet.
 Skip	Átugrás	Kihagyás
 Review seed words	Seed szavak áttekintése	Helyreállító szavak áttekintése
 Word #{} is not "{}"!	A {}. szó nem "{}"!	A(z) {}. szó nem „{}”!
@@ -171,14 +174,14 @@ Your transcribed SeedQR does not match your original seed!	Az átírt SeedQR nem
 Your transcribed SeedQR could not be read!	Az átírt SeedQR nem olvasható!	A lemásolt SeedQR nem volt olvasható!
 Your transcribed SeedQR successfully scanned and yielded the same seed.	Az átírt SeedQR sikeresen szkennelve lett és ugyan azt a seed-et teremtette.	A lemásolt SeedQR beolvasása sikeres, a seed egyezik az eredetivel.
 Sig type can't be auto-detected from this address. Please specify:	Az aláírás típusa nem kideríthető automatikusan ebből a címből. Kérem pontosítsa:	A cím alapján az aláírástípus nem állapítható meg. Válasszon:
-Skip 10	Átugrás 10-zel	10 kihagyása
+Skip 10	Átugrás 10-zel	Ugrás 10 címmel
 {threshold} of {n}	{threshold} a {n} közül	{n}-ből {threshold}
 Signing messages for custom derivation paths not supported	Üzenetek aláírása saját származtatási útak segítségével nem támogatott	Egyéni származtatási útvonallal az üzenetaláírás nem támogatott.
 Dev Options	Dev Opciók	Fejlesztői beállítások
 Selection Required	Kiválasztás szükséges	Választás szükséges
 At least one option must be selected for "{}".	Legalább egy lehetőséget ki kell válaszatni ehhez: "{}".	A(z) „{}” beállításnál legalább egy lehetőséget válasszon.
 Return to setting	Visszalépés a beállításokba	Vissza a beállításhoz
-Persistent Settings enabled. Settings saved to SD card.	Megmaradó beállítások engedélyezve. A beállítások mentve az SD-kártyára.	Tartós beállítások engedélyezve és az SD-kártyára mentve.
+Persistent Settings enabled. Settings saved to SD card.	Megmaradó beállítások engedélyezve. A beállítások mentve az SD-kártyára.	A beállítások megőrzése engedélyezve. Mentés az SD-kártyára megtörtént.
 Settings updated in temporary memory	Beállítások frissítve az ideiglenes memóriában	A beállítások a memóriában frissítve.
 Tools	Ezközök	Eszközök
 Mnemonic Length	Emlékezeterősítő hossza	Helyreállító szavak száma
@@ -199,7 +202,7 @@ This is still on our to-do list!	Ez még mindíg a to-do listánkon van!	Ez a fu
 Work In Progress	Folyamatban lévő munka	Fejlesztés alatt
 Network Mismatch	Hálózati eltérés	Eltérő hálózat
 Change Setting	Beállítás megváltoztatása	Beállítás módosítása
-Current network setting ({network}) doesn't match {derivation_path}.	A jelenlegi hálózati beállítás ({network}) nem egyezik ezzel: {derivation_path}.	A hálózat ({network}) nem egyezik a származtatási útvonallal: {derivation_path}.
+Current network setting ({network}) doesn't match {derivation_path}.	A jelenlegi hálózati beállítás ({network}) nem egyezik ezzel: {derivation_path}.	A beállított hálózathoz ({network}) nem illik a származtatási útvonal: {derivation_path}.
 Disconnect power and check for a loose camera connection.	Kapcsolja ki a tápellátást, és ellenőrizze, hogy nincs-e meglazult kameracsatlakozás.	Szakítsa meg a tápellátást, és ellenőrizze a kamera csatlakozását.
 "{}" is currently disabled in Settings.	"{}" beállítás jelenleg le van tiltva.	A(z) „{}” jelenleg le van tiltva a beállításokban.
 Option Disabled	Lehetőség letiltva	Letiltott lehetőség
