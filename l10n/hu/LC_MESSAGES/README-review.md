@@ -1,15 +1,22 @@
-# Hungarian translation review draft (2026-12-27; V1.6)
+# Hungarian localization — owner-approved review candidate (2026-12-27)
 
-**AI-assisted working draft — not an upstream submission, not human approved, not a production firmware release.** SeedSigner requires volunteer translations/review through Transifex; please do not submit this branch to the upstream repository as-is. The Hungarian volunteer reviewer should check each proposed string in context, make the final choices in Transifex, and export a clean official-format `messages.po`. Existing translator credits and original source references are retained.
+This is the Hungarian review candidate in the contributor's fork, **not an upstream-approved translation or a request to merge AI-translated strings**. SeedSigner's official volunteer localization workflow is Transifex; an approved export is still needed before upstream submission.
 
-- `messages.po`: 350 original singular/plural msgids (352 gettext translation values); 209 proposals differ from upstream blob `2af346b6089c323fc1062e87f06ca51daac3398f`. Unchanged messages reviewed for basic consistency.
-- `messages-v0.8.8-ui-review.po`: above plus 50 literal source strings missing from the current Hungarian catalog, and 3 custom UI labels (Power, Camera, Dice); 405 gettext values. This is a separate experimental catalog for the local UI prototype. Do not mix the supplemental keys into the official Transifex export.
-- `review.tsv`: original English, previous Hungarian, proposed Hungarian for the 209 modified entries.
-- `supplement.tsv`: the 53 new local review translations.
-- `Hungarian-UI-review-preview.png`: programmatic menu render using the actual prototype renderer, with a fictional demo fingerprint. Not photos of a physical device.
+## Review and approval
 
-V1.6 review: 34 changed values and 2 previously untranslated transactional buttons compared with V1.5. See `v1.6-review.tsv` for the precise delta. The compact warning “Nem támogatott típus” is intentional; its explanatory message explicitly mentions the descriptor. “Mégis folytatom” fits the warning button without truncation. No application logic changed.
+The native Hungarian contributor reviewed the comparison workbook, individually approving 162 strings and editing 40; 7 were marked as questions and 196 were not individually marked reviewed. After a further AI-assisted terminology and technical QA pass (33 adjustments relative to the workbook's selected text), the contributor explicitly approved the resulting package for GitHub publication on December 27, 2026. This is overall owner approval, not evidence that every string was independently checked one by one. Original translator credits are preserved.
 
-Validation: all named/positional format placeholders and double percent escapes preserved; plural entries compile and load via Python gettext; Hungarian character coverage tested using the release's OpenSans Regular and SemiBold fonts; 21 literal warning headlines fit the release's 224px text area at 17px. The five main menu routes and sample submenu selections rendered and passed in a mocked GPIO/display harness. Full screenshot regression across all firmware flows, physical-device testing, dynamic text overflow, native Hungarian volunteer review and maintainer acceptance remain pending.
+## Files
 
-Crypto, signing logic, BIP39 English wordlist and security settings are not changed. No modified firmware binary is distributed in this language review package or branch.
+- `messages.po`: 350 original singular/plural msgids (352 gettext translation values); 188 values differ from the original upstream Hungarian catalog (blob 2af346b6089c323fc1062e87f06ca51daac3398f).
+- `messages-v0.8.8-ui-review.po`: the same 352 values plus 53 separate local prototype translations (405 values total). Do not mix the supplemental keys into the official Transifex export.
+- `review.tsv`: current English/previous/proposed comparison.
+- `supplement.tsv`: current supplemental strings.
+- `v1.6-review.tsv` and the rendered UI preview: historical materials from the earlier prototype; not an exact rendering of the current text.
+- `ELLENORZES.md`: Hungarian QA change log and proposed resolutions to the seven previously open questions, subsequently covered by the owner's overall approval.
+
+## QA and limitations
+
+All 405 values were reconciled against the source catalogs. Both catalogs were compiled and read back with Python gettext. All format placeholders, plural forms and double-percent escapes were preserved, all translated glyphs were present in OpenSans Regular and SemiBold, and all literal translation calls identified in the local v0.8.8 source were covered. Fifteen direct warning headlines passed a 17 px / 224 px width check. Native and Nested Segwit are distinguished; the requested spelling of QR kód and BIP-39 jelszó is consistent.
+
+Full screen/flow regression, dynamic text overflow, physical device retesting of this revision, and the formal Transifex workflow remain pending. No crypto, signing logic, original BIP39 wordlist, or firmware binary is changed or distributed by this branch.

@@ -12,7 +12,7 @@ recipient 1	címzett 1	1. címzett
 recipient {}	címzett {}	{}. címzett
 Transaction Math	Tranzakció számítás	Tranzakció összegei
 change address	visszajáró címe	visszajáró cím
-Address verified!	Cím hitelesítve!	A cím ellenőrizve!
+Address verified!	Cím hitelesítve!	Cím ellenőrizve!
 raw hex data	nyers hex adat	nyers hexadecimális adat
 Click to approve this transaction	Kattintson a tranzakció jóváhagyásához	Nyomja meg a gombot a tranzakció jóváhagyásához.
 Privacy Leak!	Adatvédelmi szivárgás!	Adatvédelmi kockázat!
@@ -22,32 +22,26 @@ SeedSigner is restarting.\n\nAll in-memory data will be wiped.	SeedSigner újrai
 Just Unplug It	Csak húzza ki	Húzza ki a tápkábelt
 It is safe to disconnect power at any time.	Az áramellátás bármely pillanatban biztonságosan megszüntethető.	A tápellátás bármikor biztonságosan megszakítható.
 fingerprint	ujjlenyomat	kulcsujjlenyomat
-Seed Words: {}/{}	Seed szavak: {}/{}	Helyreállító szavak: {}/{}
-BIP-85 Index	BIP-85 index	BIP-85-index
 Verify Backup?	Biztonsági mentés ellenőrzése?	Ellenőrzi a mentést?
-Optionally verify that your mnemonic backup is correct.	Opcionálisan ellenőrizze, hogy a emlékezeterősítő biztonság mentése helyes.	Ellenőrizheti, hogy a helyreállító szavak mentése helyes-e.
+Optionally verify that your mnemonic backup is correct.	Opcionálisan ellenőrizze, hogy a emlékezeterősítő biztonság mentése helyes.	Ellenőrizheti, hogy a seed szavak biztonsági mentése helyes-e.
 Derivation Path	Származtatási út	Származtatási útvonal
 Xpub Details	Xpub részletek	Xpub részletei
 Fingerprint	Ujjlenyomat	Kulcsujjlenyomat
-Xpub	Xpub	xpub
-BIP-39 Passphrase	BIP-39 jelszó	BIP-39-jelmondat
-Verify Passphrase	Jelszó ellenőrzése	Jelmondat ellenőrzése
 changes fingerprint	ujjlenyomatot módosít	módosítja a kulcsujjlenyomatot
-BIP-39 wordlist indices	A BIP-39 szólista indexei	BIP-39-szólista indexei
 Raw entropy bits	Nyers entrópia bitek	Nyers entrópiabitek
 Transcribe SeedQR	SeedQR átírása	SeedQR lemásolása
 Begin {}x{}	{}x{} kezdése	{}×{} kezdése
-click to exit	Kattintson a kilépéshez	gombnyomásra kilép
+click to exit	Kattintson a kilépéshez	Gombnyomásra kilép
 Optionally scan your transcribed SeedQR to confirm that it reads back correctly.	Opcionálisan szkennelje a lemásolt SeedQR-t és igazolja annak hitelességét.	Beolvashatja a lemásolt SeedQR-t, hogy ellenőrizze az olvashatóságát.
-Multisig Verification	Többaláírás ellenőrzése	Multisig-ellenőrzés
-Load your multisig wallet descriptor to verify your receive/self-transfer or change address.	Töltse be a többaláírásos tárca leírót a fogadási/öntranszfer vagy visszajáró cím hitelesítéséhez.	A fogadási (saját) vagy visszajáró cím ellenőrzéséhez töltse be a multisig tárcadeszkriptort.
+Multisig Verification	Többaláírás ellenőrzése	Multisig ellenőrzés
+Load your multisig wallet descriptor to verify your receive/self-transfer or change address.	Töltse be a többaláírásos tárca leírót a fogadási/öntranszfer vagy visszajáró cím hitelesítéséhez.	A fogadási (saját) vagy visszajáró cím ellenőrzéséhez töltse be a multisig deszkriptort (tárcaleírót).
 Descriptor Loaded	Tárcaleíró betöltve	Deszkriptor betöltve
 Policy	Szabály	Aláírási feltétel
 Signing Keys	Aláíró kulcsok	Aláírókulcsok
 derivation path	származtatási út	származtatási útvonal
 Clear	Tisztitás	Törlés
 SeedSigner is 100%% free & open source, funded solely by the Bitcoin community.\n\nDonate onchain or LN at:	A SeedSigner 100%%-ban ingyenes és nyílt forráskódú. Kizárólag a Bitcoin-közösség támogatja.\nAdományozás on-chain vagy LN-en:	A SeedSigner 100%%-ban ingyenes és nyílt forráskódú, kizárólag a Bitcoin-közösség támogatja.\n\nAdomány on-chain vagy LN-en:
-Settings QR	Beállítások QR	Beállítások QR-kódja
+Settings QR	Beállítások QR	Beállítások QR kódja
 Home	Otthon	Főmenü
 click a button	nyomjon egy gombot	nyomjon meg egy gombot
 reshoot	ismétlés	újrafelvétel
@@ -56,7 +50,7 @@ The {mnemonic_length}th word is built from {num_bits} more entropy bits plus aut
 Your input: "{}"	Bemeneted: "{}"	A megadott érték: „{}”
 Checksum	Ellenőrző összeg	Ellenőrzőösszeg
 Final Word: "{}"	Utolsó szó: "{}"	Utolsó szó: „{}”
-Wallet descriptor	Tárca leírása	Tárcadeszkriptor
+Wallet descriptor	Tárca leírása	Deszkriptor (tárcaleíró)
 Next {}	Következő {}	Következő {} cím
 Prompt	Bemenet	Rákérdezés
 Specter legacy	Specter régi	Specter (régi)
@@ -65,28 +59,22 @@ BTC | sats hybrid	BTC | sat-ok hibrid	BTC / sat vegyesen
 Store Settings on SD card	Beállítások mentése az SD kártyára	Beállítások mentése SD-kártyára
 Insert SD card to enable	Helyezzen be SD kártyát az engedélyezéshez	Helyezzen be SD-kártyát az engedélyezéshez.
 Multisig	Tőbbaláírásos	Multisig
-Native Segwit	Native Segwit	Native SegWit
-Nested Segwit	Nested Segwit	Nested SegWit
 Custom Derivation	Saját származtatás	Egyéni származtatás
 Until SD removed	Amíg az SD kártya nincs eltávolítva	Az SD-kártya eltávolításáig
-Custom Extension	Saját kiterjesztés	Electrum-jelmondat
-Mnemonic language	Emlékezeterősítő nyelv	Helyreállító szavak nyelve
+Custom Extension	Saját kiterjesztés	Electrum jelszó
+Mnemonic language	Emlékezeterősítő nyelv	Seed szavak nyelve
 Persistent settings	Megmaradó beállítások	Beállítások megőrzése
 Denomination display	Címletkijelző	Összeg egysége
-Bitcoin network	Bitcoin hálózat	Bitcoin-hálózat
-QR code density	QR kód sűrűsége	QR-kód sűrűsége
-Xpub QR format	Xpub QR formátum	Xpub QR-formátuma
+Xpub QR format	Xpub QR formátum	Xpub QR formátuma
 Show xpub details	Xpub részletei megjelenítése	Xpub részleteinek megjelenítése
-BIP-39 passphrase	BIP-39 jelszó	BIP-39-jelmondat
 Camera rotation	Kamera elforgatás	Kamera elforgatása
 BIP-85 child seeds	BIP-85 gyermek seed-ek	BIP-85 származtatott seedek
 Electrum seeds	Electrum seed-ek	Electrum seedek
-Native Segwit only	Kizárólag Native Segwit	Csak Native SegWit
 MicroSD notification duration	MicroSD értesítés időtartama	MicroSD-értesítés időtartama
 Show dire warnings	Komoly figyelmeztetések megjelenítése	Súlyos figyelmeztetések megjelenítése
-Show QR brightness tips	QR fényerejének tippjei megjelenítése	QR-fényerőtippek megjelenítése
+Show QR brightness tips	QR fényerejének tippjei megjelenítése	QR fényerőtippek megjelenítése
 Invert colors	Színek megfordítása	Színek invertálása
-QR background color	QR hátterének színe	QR-kód háttérszíne
+QR background color	QR hátterének színe	QR kód háttérszíne
 Scan a seed	Seed szkennelése	Seed beolvasása
 Enter 12-word seed	Írja be a 12 szavas seed-et	12 szó bevitele
 Enter 24-word seed	Írja be a 24 szavas seed-et	24 szó bevitele
@@ -102,76 +90,67 @@ Your Change	Az Ön visszajárója	Visszajáró összeg
 Self-Transfer	Öntranszfer	Saját címre utalás
 Verify multisig addr	Többaláírásos cím hitelesítése	Multisig cím ellenőrzése
 Verifying Self-Transfer...	Öntranszfer ellenőrzése...	Saját cím ellenőrzése...
-Transaction's {} address could not be verified from wallet descriptor.	A tranzakció {} címét nem lehetett leellenőrizni a tárca leíró segítségével.	A tranzakció {} címét nem sikerült ellenőrizni a tárcadeszkriptor alapján.
+Transaction's {} address could not be verified from wallet descriptor.	A tranzakció {} címét nem lehetett leellenőrizni a tárca leíró segítségével.	A tranzakció {} címét nem sikerült ellenőrizni a deszkriptor alapján.
 Transaction's {} address could not be generated from your seed.	A tranzakció {} címét nem lehetett megépíteni a seed-ből.	A tranzakció {} címét nem sikerült származtatni a seedből.
-Address Verification Failed	Cím igazolása sikertelen	Sikertelen címellenőrzés
+Address Verification Failed	Cím igazolása sikertelen	Cím ellenőrzése sikertelen
 Approve transaction	Tranzakció jöváhagyása	Tranzakció jóváhagyása
 Select different seed	Válasszon egy másik seed-et	Másik seed kiválasztása
 Signing Failed	Aláírás sikertelen	Sikertelen aláírás
 Signing with this seed did not add a valid signature.	Ezzel a seed-del való aláírás nem eredményezett helyes aláírást.	Ezzel a seeddel nem sikerült érvényes aláírást hozzáadni.
-Scan a QR code	QR kód szkennelése	QR-kód beolvasása
-QRCode not recognized or not yet supported.	A QR kód nem lett felismerve vagy még nem támogatott.	Ismeretlen vagy nem támogatott QR-kód.
-Wrong QR Type	Hibás QR típus	Nem megfelelő QR-kódtípus
+Scan a QR code	QR kód szkennelése	QR kód beolvasása
+QRCode not recognized or not yet supported.	A QR kód nem lett felismerve vagy még nem támogatott.	Ismeretlen vagy nem támogatott QR kód.
+Wrong QR Type	Hibás QR típus	Nem várt QR kódtípus
 Scan Transaction	Tranzakció szkennelése	Tranzakció beolvasása
 Expected a transaction	Tranzakció elvárva	Tranzakció szükséges
 Scan SeedQR	SeedQR szkennelése	SeedQR beolvasása
 Expected a SeedQR	SeedQR elvárva	SeedQR szükséges
 Scan descriptor	Tárca leírása szkennelése	Deszkriptor beolvasása
-Expected a wallet descriptor QR	Tárca leíró QR elvárva	Tárcadeszkriptor-QR szükséges
-Scan address QR	Cím QR szkennelése	Cím QR-kódjának beolvasása
-Expected an address QR	Cím QR elvárva	Cím QR-kódja szükséges
-Unknown QR Type	Ismeretlen QR típus	Ismeretlen QR-kódtípus
-QRCode is invalid or is a data format not yet supported.	A QR-kód érvénytelen, vagy ez a formátum még nem támogatott.	A QR-kód érvénytelen vagy nem támogatott adatformátumú.
+Expected a wallet descriptor QR	Tárca leíró QR elvárva	Deszkriptor QR kódja szükséges
+Scan address QR	Cím QR szkennelése	Cím QR kódjának beolvasása
+Expected an address QR	Cím QR elvárva	Cím QR kódja szükséges
+Unknown QR Type	Ismeretlen QR típus	Ismeretlen QR kódtípus
+QRCode is invalid or is a data format not yet supported.	A QR-kód érvénytelen, vagy ez a formátum még nem támogatott.	A QR kód érvénytelen vagy nem támogatott adatformátumú.
 With support from:	Támogatásával:	Támogatók:
 In-Memory Seeds	Memóriában lévő seed-ek	Betöltött seedek
-Load the seed to verify	Töltsön be egy seed-et annak igazolásához	Töltse be az ellenőrzéshez használt seedet.
+Load the seed to verify	Töltsön be egy seed-et annak igazolásához	Töltse be az ellenőrzéshez használandó seedet.
 Select seed to verify	Válasszon ki egy seed-et annak igazolásához	Seed kiválasztása ellenőrzéshez
 Load the seed to sign with	Töltsön be egy seed-et amivel aláír	Töltse be az aláíráshoz használt seedet.
 Select seed to sign with	Válasszon ki egy seed-et amivel aláír	Seed kiválasztása aláíráshoz
 Scan a SeedQR	SeedQR szkennelése	SeedQR beolvasása
 Create a seed	Seed készítése	Seed létrehozása
-Seed Word #{}	{}. seed szó	{}. helyreállító szó
 Invalid Mnemonic!	Helytelen emlékezeterősítő!	Érvénytelen helyreállító szósor!
 Checksum failure; not a valid seed phrase.	Ellenőrzőösszegi hiba; helytelen seed kifejezés.	Hibás ellenőrzőösszeg. Érvénytelen helyreállító szósor.
-Edit passphrase	Jelszó megváltoztatása	Jelmondat módosítása
-Discard passphrase	Jelszó elvetése	Jelmondat elvetése
-Skip passphrase	Jelszó átugrása	Jelmondat kihagyása
-Discard passphrase?	Jelszó elvetése?	Elveti a jelmondatot?
-Your current passphrase entry will be erased.	A jelenlegi jelszó megsemmisítésre kerül.	A most megadott jelmondat törlődik.
-Skip passphrase?	Jelszó átugrása?	Kihagyja a jelmondatot?
-You have not entered a passphrase yet.	Még nem adott meg jelszavat.	Még nem adott meg jelmondatot.
+Skip passphrase	Jelszó átugrása	Jelszó kihagyása
+Discard passphrase?	Jelszó elvetése?	Elveti a jelszót?
+Your current passphrase entry will be erased.	A jelenlegi jelszó megsemmisítésre kerül.	A jelenlegi jelszó törlődik.
+Skip passphrase?	Jelszó átugrása?	Kihagyja a jelszót?
+You have not entered a passphrase yet.	Még nem adott meg jelszavat.	Még nem adott meg jelszót.
 Wipe seed {} from the device?	Kitörli a {} seed-et a készülékről?	Törli a(z) {} seedet az eszköz memóriájából?
 Discard Seed?	Seed elvetése?	Elveti a seedet?
-Electrum Warning	Electrum figyelmeztetés	Electrum-figyelmeztetés
 Some features are disabled for Electrum seeds.	Valamely funkciók nem elérhetőek Electrum seed-ekhez.	Egyes funkciók Electrum seedekkel nem érhetők el.
 Scan transaction	Tranzakció szkennelése	Tranzakció beolvasása
 Backup seed	Seed biztonsági mentése	Seed mentése
 BIP-85 child seed	BIP-85 gyermek seed	BIP-85 származtatott seed
-View seed words	Seed szavak megtekintése	Helyreállító szavak megtekintése
 Backup Seed	Seed biztonsági mentése	Seed mentése
-Xpub QR Format	Xpub QR formátumban	Xpub QR-formátuma
+Xpub QR Format	Xpub QR formátumban	Xpub QR formátuma
 Xpub can be used to view all future transactions.	Az xpub segítségével az összes jövendőbeli tranzakció látható.	Az xpub alapján követhetők a hozzá tartozó jövőbeli tranzakciók.
 Generating xpub...	xpub létrehozása...	Xpub származtatása...
-You must keep your seed words private & away from all online devices.	Titokban kell tartania a seed szavakat és tartsa messze bármilyen online ezköztől.	Tartsa titokban a helyreállító szavakat, és ne vigye be őket online eszközre.
+You must keep your seed words private & away from all online devices.	Titokban kell tartania a seed szavakat és tartsa messze bármilyen online ezköztől.	Tartsa titokban a seed szavakat, és soha ne vigye be őket online eszközre.
 Child #{}	{}. gyermek	{}. származtatott seed
-Seed Words	Seed szavak	Helyreállító szavak
 BIP-85 Num Words	BIP-85 Num szavak	BIP-85 szószám
-BIP-85 Index Error	BIP-85 index hiba	Hibás BIP-85-index
+BIP-85 Index Error	BIP-85 index hiba	Hibás BIP-85 index
 Invalid Child Index	Helytelen gyermek index	Érvénytelen index
 BIP-85 Child Index must be between 0 and 2^31-1.	A BIP-85 gyermek indexe kötelezően 0 és 2^31-1 között kell legyen.	A BIP-85 származtatási indexe 0 és 2^31-1 közötti lehet.
 Skip	Átugrás	Kihagyás
-Review seed words	Seed szavak áttekintése	Helyreállító szavak áttekintése
 Word #{} is not "{}"!	A {}. szó nem "{}"!	A(z) {}. szó nem „{}”!
 Wrong Word!	Helytelen szó!	Hibás szó!
 Verification Error	Igazolási hiba	Ellenőrzési hiba
-Backup Verified	Biztonsági mentés ellenőrizve	Mentés ellenőrizve
-All mnemonic backup words were successfully verified!	Minden emlékezeterősítő tartalékszó sikeresen igazolva lett!	A mentés összes helyreállító szava helyes!
-SeedQR Format	SeedQR formátum	SeedQR-formátum
+All mnemonic backup words were successfully verified!	Minden emlékezeterősítő tartalékszó sikeresen igazolva lett!	A biztonsági mentés összes seed szava helyes!
 SeedQR is your private key!	A SeedQR a privát kulcsa!	SeedQR = privát kulcs!
 Never photograph or scan it into a device that connects to the internet.	Soha ne fotózza le vagy szkennelje be egy internetre csatlakoztatott eszközzel.	Soha ne fényképezze le vagy olvassa be internethez kapcsolódó eszközzel.
 Scan your SeedQR	Szkennelje be a SeedQR-t	Olvassa be a SeedQR-t.
 Your transcribed SeedQR does not match your original seed!	Az átírt SeedQR nem egyezik meg az eredeti seed-del!	A lemásolt SeedQR nem egyezik az eredeti seeddel!
-Your transcribed SeedQR could not be read!	Az átírt SeedQR nem olvasható!	A lemásolt SeedQR nem volt olvasható!
+Your transcribed SeedQR could not be read!	Az átírt SeedQR nem olvasható!	A lemásolt SeedQR nem olvasható!
 Your transcribed SeedQR successfully scanned and yielded the same seed.	Az átírt SeedQR sikeresen szkennelve lett és ugyan azt a seed-et teremtette.	A lemásolt SeedQR beolvasása sikeres, a seed egyezik az eredetivel.
 Sig type can't be auto-detected from this address. Please specify:	Az aláírás típusa nem kideríthető automatikusan ebből a címből. Kérem pontosítsa:	A cím alapján az aláírástípus nem állapítható meg. Válasszon:
 Skip 10	Átugrás 10-zel	Ugrás 10 címmel
@@ -184,10 +163,10 @@ Return to setting	Visszalépés a beállításokba	Vissza a beállításhoz
 Persistent Settings enabled. Settings saved to SD card.	Megmaradó beállítások engedélyezve. A beállítások mentve az SD-kártyára.	A beállítások megőrzése engedélyezve. Mentés az SD-kártyára megtörtént.
 Settings updated in temporary memory	Beállítások frissítve az ideiglenes memóriában	A beállítások a memóriában frissítve.
 Tools	Ezközök	Eszközök
-Mnemonic Length	Emlékezeterősítő hossza	Helyreállító szavak száma
+Mnemonic Length	Emlékezeterősítő hossza	Seed szavak száma
 Coin flip entropy	Érmefeldobás entrópia	Entrópia érmedobással
 Word selection entropy	Szóválasztó entrópia	Entrópia szóválasztással
-Scan wallet descriptor	Tárca leírása szkennelése	Tárcadeszkriptor beolvasása
+Scan wallet descriptor	Tárca leírása szkennelése	Deszkriptor beolvasása
 Receive addresses	fogadási címek	Fogadási címek
 Change addresses	visszajáró címek	Visszajáró címek
 {threshold} / {n} multisig	{threshold} / {n} többaláírás	{threshold}/{n} multisig
@@ -195,7 +174,7 @@ Custom Derivation address explorer not yet implemented	Saját származtatási c�
 Single sig descriptors not yet supported	Egy aláírásos leírások még nincsenek témogatva	Az egyaláírásos deszkriptorok még nem támogatottak.
 Receive Addrs	fogadási címek	Fogadási címek
 Change Addrs	visszajáró címek	Visszajáró címek
-Scan	Szkennelés	QR-olvasás
+Scan	Szkennelés	QR olvasás
 Seeds	Seed-ek	Seedek
 Reset / Power	Visszaállítás / Áram	Újraindítás / Kikapcsolás
 This is still on our to-do list!	Ez még mindíg a to-do listánkon van!	Ez a funkció még fejlesztés alatt áll!

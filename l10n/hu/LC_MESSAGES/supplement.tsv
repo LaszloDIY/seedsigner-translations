@@ -16,7 +16,7 @@ The transaction's change/self-transfer output is not going back to your wallet.	
 This address can't be verified as yours unless you scan your descriptor.	A deszkriptor beolvasása nélkül nem igazolható, hogy a cím az Öné.
 This descriptor is not for the wallet this transaction spends from.	Ez a deszkriptor nem ahhoz a tárcához tartozik, amelyből a tranzakció költ.
 This device can't verify addresses with this descriptor.	Az eszköz ezzel a deszkriptorral nem tud címeket ellenőrizni.
-This transaction burns these sats in OP_RETURN outputs. They can never be spent.	A tranzakció OP_RETURN kimenetekben égeti el ezeket a satokat. Többé nem költhetők el.
+This transaction burns these sats in OP_RETURN outputs. They can never be spent.	A tranzakció ezeket a satokat OP_RETURN kimenetekben véglegesen elégeti. Többé nem költhetők el.
 This transaction claims taproot and non-taproot keys for the same script.	A tranzakció ugyanahhoz a szkripthez Taproot és nem Taproot kulcsokat ad meg.
 This transaction claims too many keys for one of its outputs.	A tranzakció túl sok kulcsot ad meg az egyik kimenethez.
 This transaction has a fee higher than {}%% of the total output value (excluding change).	A díj nagyobb, mint a kimenetek összértékének {}%%-a (a visszajáró nélkül).
